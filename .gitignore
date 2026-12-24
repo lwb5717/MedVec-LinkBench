@@ -1,0 +1,17 @@
+# Never commit raw medical data, embeddings, checkpoints, or patient manifests
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.dcm
+*.dat
+*.hea
+*.parquet
+*SEALED_HOLDOUT_MANIFEST*.json
+__pycache__/
+*.pyc
+.DS_Store
+*.log

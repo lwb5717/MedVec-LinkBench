@@ -1,0 +1,159 @@
+{
+  "audit_utc": "2026-12-07T05:07:45Z",
+  "s0_manifest_sha256": "57f43fc705ea3aab0a2c668ac32c8e1759ff36375938179ae841c7c482f5f941",
+  "s0_manifest_intact": true,
+  "s0_counts": {
+    "sealed_nih": 6179,
+    "sealed_chexpert": 24352
+  },
+  "cohorts": {
+    "exploratory_nih": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261205T1247Z_d2_pilot_v1/results/nih_manifest.jsonl",
+      "n_rows": 14246,
+      "n_unique_patients": 7123,
+      "split_patient_counts": {
+        "CAL": 1424,
+        "FIT": 4273,
+        "TEST": 1426
+      },
+      "fit_cal_overlap": 0,
+      "fit_test_overlap": 0,
+      "cal_test_overlap": 0,
+      "zero_leakage_ok": true
+    },
+    "exploratory_chexpert": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/chexpert_manifest.jsonl",
+      "n_rows": 6000,
+      "n_unique_patients": 6000,
+      "split_patient_counts": {
+        "CAL": 1200,
+        "FIT": 3600,
+        "TEST": 1200
+      },
+      "fit_cal_overlap": 0,
+      "fit_test_overlap": 0,
+      "cal_test_overlap": 0,
+      "zero_leakage_ok": true
+    },
+    "exploratory_odir": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261205T1247Z_d2_pilot_v1/results/odir_manifest.jsonl",
+      "n_rows": 6068,
+      "n_unique_patients": 3034,
+      "split_patient_counts": {
+        "CAL": 606,
+        "FIT": 1820,
+        "TEST": 608
+      },
+      "fit_cal_overlap": 0,
+      "fit_test_overlap": 0,
+      "cal_test_overlap": 0,
+      "zero_leakage_ok": true
+    },
+    "exploratory_ptbxl": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/ptbxl_manifest.jsonl",
+      "n_rows": 21799,
+      "n_unique_patients": 18869,
+      "split_patient_counts": {
+        "CAL": 422,
+        "FIT": 1267,
+        "FIT_DIAG_ONLY": 16758,
+        "TEST": 422
+      },
+      "fit_cal_overlap": 0,
+      "fit_test_overlap": 0,
+      "cal_test_overlap": 0,
+      "zero_leakage_ok": true
+    },
+    "confirmatory_c1b_nih_sealed": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c1b_nih_sealed/nih_sealed_manifest.jsonl",
+      "n_rows": 12358,
+      "n_unique_patients": 6179,
+      "split_patient_counts": {
+        "CAL": 1236,
+        "FIT": 3707,
+        "TEST": 1236
+      },
+      "fit_cal_overlap": 0,
+      "fit_test_overlap": 0,
+      "cal_test_overlap": 0,
+      "zero_leakage_ok": true
+    },
+    "confirmatory_c1c_mimic_ecg": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c1c_mimic_ecg/mimic_ecg_manifest.jsonl",
+      "n_rows": 20000,
+      "n_unique_patients": 10000,
+      "split_patient_counts": {
+        "CAL": 2000,
+        "FIT": 6000,
+        "TEST": 2000
+      },
+      "fit_cal_overlap": 0,
+      "fit_test_overlap": 0,
+      "cal_test_overlap": 0,
+      "zero_leakage_ok": true
+    },
+    "confirmatory_c1d_grape": {
+      "path": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c1d_grape/grape_manifest.json",
+      "n_rows": 631,
+      "n_unique_patients": 144,
+      "n_unique_eyes": 263,
+      "zero_leakage_ok": true,
+      "note": "Tier 1/2 zero-training on GRAPE; Tier 3 sensitivity uses patient-disjoint 50/15/35 & 5-fold CV"
+    }
+  },
+  "cross_disjointness": {
+    "exploratory_nih_vs_sealed_nih": 0,
+    "exploratory_chexpert_vs_sealed_chexpert": 0,
+    "c1b_vs_exploratory_nih": 0,
+    "c1b_is_exact_subset_of_sealed_nih": true,
+    "institutional_disjointness": "NIH Clinical Center (Bethesda MD) vs Stanford CheXpert (Palo Alto CA) vs BIDMC MIMIC-IV-ECG (Boston MA) vs German PTB-XL vs China GRAPE/ODIR: independent institutions and ID namespaces"
+  },
+  "pre_osf_post_s0_forensic_scan": {
+    "run_20261206T1101Z_d2_phase3_v1": {
+      "scanned_jsonl_npz": 905,
+      "sealed_nih_overlap": 0,
+      "sealed_chex_overlap": 0,
+      "hit_files": [],
+      "clean_ok": true
+    },
+    "run_20261206T1515Z_d2_nc_A_v1": {
+      "scanned_jsonl_npz": 0,
+      "sealed_nih_overlap": 0,
+      "sealed_chex_overlap": 0,
+      "hit_files": [],
+      "clean_ok": true
+    },
+    "run_20261206T1535Z_d2_nc_E0_hubertecg_v1": {
+      "scanned_jsonl_npz": 1,
+      "sealed_nih_overlap": 0,
+      "sealed_chex_overlap": 0,
+      "hit_files": [],
+      "clean_ok": true
+    },
+    "run_20261206T1540Z_d2_nc_B_v1": {
+      "scanned_jsonl_npz": 3,
+      "sealed_nih_overlap": 0,
+      "sealed_chex_overlap": 0,
+      "hit_files": [],
+      "clean_ok": true
+    },
+    "run_20261206T1615Z_d2_nc_C1C2_draft_v1": {
+      "scanned_jsonl_npz": 0,
+      "sealed_nih_overlap": 0,
+      "sealed_chex_overlap": 0,
+      "hit_files": [],
+      "clean_ok": true
+    }
+  },
+  "post_osf_c1a_untouched_scan": {
+    "run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1": {
+      "scanned_jsonl_npz": 1143,
+      "chex_named_files": [],
+      "chex_parquet_code_refs": [],
+      "sealed_chex_overlap": 0,
+      "c1a_100pct_untouched": true
+    }
+  },
+  "OVERALL_F2_PASS": true,
+  "runtime_s": 10.57
+}

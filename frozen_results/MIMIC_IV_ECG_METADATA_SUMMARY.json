@@ -1,0 +1,346 @@
+{
+  "timestamp_utc": "2026-12-07T01:07:36Z",
+  "zip_path": "/2020900074/MAP/data/MedVecAudit/mimic_iv_ecg/mimic-iv-ecg-diagnostic-electrocardiogram-matched-subset-1.0.zip",
+  "zip_size_bytes": 36295288053,
+  "zip_sha256": "a2de85148e34984baca84460026ab439535d478233a638d521d4c2934b0d168f",
+  "sha256sums_line_count": 1601076,
+  "metadata_checksums": {
+    "LICENSE.txt": {
+      "sha256": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017",
+      "expected_in_SHA256SUMS": "bcdfcd4f31c790e30fb645dc36414907172405897adff329ad379eed85d12017",
+      "match": true
+    },
+    "RECORDS": {
+      "sha256": "9d76a48ef5ac66def5b0800cf66eae09fad7f01adb47173f23e29cb34d263bb1",
+      "expected_in_SHA256SUMS": "9d76a48ef5ac66def5b0800cf66eae09fad7f01adb47173f23e29cb34d263bb1",
+      "match": true
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "bbc9b43e6eb5861f8afe42639e85182e8905648592c393e18217ffb3593646e4",
+      "expected_in_SHA256SUMS": null,
+      "match": null
+    },
+    "machine_measurements.csv": {
+      "sha256": "56f6b1413221bce95bd6f48b28ca1acf27ae0b073d6f2c1d12f3af7500eabbb6",
+      "expected_in_SHA256SUMS": "56f6b1413221bce95bd6f48b28ca1acf27ae0b073d6f2c1d12f3af7500eabbb6",
+      "match": true
+    },
+    "machine_measurements_data_dictionary.csv": {
+      "sha256": "e3c98dccfb4a30889d31f7c1bde4852e6f5c9485ca92a1722b8618722e2c006e",
+      "expected_in_SHA256SUMS": "e3c98dccfb4a30889d31f7c1bde4852e6f5c9485ca92a1722b8618722e2c006e",
+      "match": true
+    },
+    "record_list.csv": {
+      "sha256": "b6f113023e955406e924a9ce10c1108f3bf8080e14cfe2f3ba3a2e858ebb621b",
+      "expected_in_SHA256SUMS": "b6f113023e955406e924a9ce10c1108f3bf8080e14cfe2f3ba3a2e858ebb621b",
+      "match": true
+    },
+    "waveform_note_links.csv": {
+      "sha256": "ecd42eae44dbd2e29016c3954c60c0e97c7004f2a5b885621344d4ceb75286e4",
+      "expected_in_SHA256SUMS": "ecd42eae44dbd2e29016c3954c60c0e97c7004f2a5b885621344d4ceb75286e4",
+      "match": true
+    }
+  },
+  "waveforms_accessed": 0,
+  "record_list_shape": [
+    800035,
+    6
+  ],
+  "record_list_columns": [
+    "subject_id",
+    "study_id",
+    "file_name",
+    "ecg_time",
+    "path",
+    "ecg_dt"
+  ],
+  "machine_measurements_shape": [
+    800035,
+    33
+  ],
+  "machine_measurements_columns": [
+    "subject_id",
+    "study_id",
+    "cart_id",
+    "ecg_time",
+    "report_0",
+    "report_1",
+    "report_2",
+    "report_3",
+    "report_4",
+    "report_5",
+    "report_6",
+    "report_7",
+    "report_8",
+    "report_9",
+    "report_10",
+    "report_11",
+    "report_12",
+    "report_13",
+    "report_14",
+    "report_15",
+    "report_16",
+    "report_17",
+    "bandwidth",
+    "filtering",
+    "rr_interval",
+    "p_onset",
+    "p_end",
+    "qrs_onset",
+    "qrs_end",
+    "t_end",
+    "p_axis",
+    "qrs_axis",
+    "t_axis"
+  ],
+  "extra_csv_schemas": {
+    "machine_measurements_data_dictionary.csv": {
+      "n_rows": 16,
+      "cols": [
+        "Variable",
+        "Description\u00a0"
+      ]
+    },
+    "waveform_note_links.csv": {
+      "n_rows": 609272,
+      "cols": [
+        "subject_id",
+        "study_id",
+        "waveform_path",
+        "note_id",
+        "note_seq",
+        "charttime"
+      ]
+    }
+  },
+  "has_age_column_in_open_mimic_ecg": false,
+  "has_sex_column_in_open_mimic_ecg": false,
+  "counts": {
+    "total_records": 800035,
+    "total_unique_subjects": 161352,
+    "subjects_ge2_ecgs_any_gap": 104008,
+    "subjects_ge2_ecgs_ge24h_span": 90904,
+    "subjects_ge6_ecgs": 38057,
+    "subjects_ge8_ecgs": 27476,
+    "records_with_nonempty_machine_report": 800034,
+    "eligible_subjects_ge2_any_with_5class_label": 88424,
+    "eligible_subjects_ge2_ge24h_with_5class_label": 78076,
+    "eligible_subjects_ge6_ge24h_with_5class_label": 31024,
+    "eligible_records_in_ge24h_pool": 578549
+  },
+  "superclass_regex_patterns": {
+    "NORM": "\\b(normal ecg|normal sinus rhythm|within normal limits|borderline normal ecg)\\b",
+    "MI": "\\b(myocardial infarct|infarct|infarction|\\bmi\\b|old\\s+\\w*\\s*mi|acute\\s+\\w*\\s*mi|prior\\s+\\w*\\s*mi|recent\\s+\\w*\\s*mi|stemi|nstemi|q\\s*waves?.*infarct)\\b",
+    "STTC": "\\b(st[\\s\\-/]*t|t[\\s\\-]*wave|st\\s+elevation|st\\s+depression|st\\s+abnormality|ischemia|ischaemia|repolarization|nonspecific st|non-specific st|qt\\s+prolong|prolonged qt)\\b",
+    "CD": "\\b(bundle branch block|rbbb|lbbb|av block|atrioventricular block|fascicular block|hemiblock|intraventricular conduction|ivcd|wpw|wolff-parkinson|pre-?excitation|bifascicular|trifascicular|first degree av|second degree av|third degree av|complete heart block|paced rhythm|pacemaker)\\b",
+    "HYP": "\\b(hypertrophy|\\blvh\\b|\\brvh\\b|left ventricular hypertrophy|right ventricular hypertrophy|atrial enlargement|\\blae\\b|\\brae\\b|biatrial|biventricular)\\b"
+  },
+  "superclass_prevalence_all_records": {
+    "NORM": 0.1957,
+    "MI": 0.2246,
+    "STTC": 0.3994,
+    "CD": 0.1823,
+    "HYP": 0.1163,
+    "any_5class": 0.8184
+  },
+  "superclass_prevalence_eligible_ge24h_records": {
+    "NORM": 0.217,
+    "MI": 0.2883,
+    "STTC": 0.5045,
+    "CD": 0.2357,
+    "HYP": 0.145
+  },
+  "top_40_standardized_report_statements": [
+    [
+      "Abnormal ECG",
+      355656
+    ],
+    [
+      "Sinus rhythm",
+      324175
+    ],
+    [
+      "Borderline ECG",
+      171372
+    ],
+    [
+      "Normal ECG",
+      116608
+    ],
+    [
+      "Left axis deviation",
+      75280
+    ],
+    [
+      "Sinus rhythm.",
+      62443
+    ],
+    [
+      "Sinus bradycardia",
+      60062
+    ],
+    [
+      "Sinus tachycardia",
+      42002
+    ],
+    [
+      "Inferior infarct - age undetermined",
+      41581
+    ],
+    [
+      "Low QRS voltages in precordial leads",
+      40238
+    ],
+    [
+      "Prolonged QT interval",
+      37034
+    ],
+    [
+      "Poor R wave progression - probable normal variant",
+      37006
+    ],
+    [
+      "Normal ECG except for rate",
+      36385
+    ],
+    [
+      "Possible anterior infarct - age undetermined",
+      34341
+    ],
+    [
+      "Right bundle branch block",
+      33513
+    ],
+    [
+      "Leftward axis",
+      33317
+    ],
+    [
+      "Atrial fibrillation",
+      32879
+    ],
+    [
+      "Left ventricular hypertrophy",
+      30707
+    ],
+    [
+      "Possible inferior infarct - age undetermined",
+      30680
+    ],
+    [
+      "Inferior T wave changes are nonspecific",
+      29560
+    ],
+    [
+      "IV conduction defect",
+      25723
+    ],
+    [
+      "Left bundle branch block",
+      23277
+    ],
+    [
+      "Lateral T wave changes are nonspecific",
+      21666
+    ],
+    [
+      "RBBB with left anterior fascicular block",
+      21027
+    ],
+    [
+      "Low QRS voltages in limb leads",
+      19675
+    ],
+    [
+      "rSr'(V1) - probable normal variant",
+      17176
+    ],
+    [
+      "Lateral ST-T changes are nonspecific",
+      16878
+    ],
+    [
+      "Anterior T wave changes are nonspecific",
+      16827
+    ],
+    [
+      "Possible left atrial abnormality",
+      14934
+    ],
+    [
+      "LVH with secondary repolarization abnormality",
+      14685
+    ],
+    [
+      "Lateral ST-T changes may be due to myocardial ischemia",
+      14572
+    ],
+    [
+      "Pacemaker rhythm - no further analysis",
+      14230
+    ],
+    [
+      "Possible anteroseptal infarct - age undetermined",
+      14035
+    ],
+    [
+      "Sinus tachycardia.",
+      13880
+    ],
+    [
+      "Inferior/lateral ST-T changes are nonspecific",
+      13722
+    ],
+    [
+      "Probable left atrial enlargement",
+      12930
+    ],
+    [
+      "Left anterior fascicular block",
+      12618
+    ],
+    [
+      "Sinus rhythm with borderline 1st degree A-V block",
+      12232
+    ],
+    [
+      "Possible left ventricular hypertrophy",
+      11903
+    ],
+    [
+      "Possible septal infarct - age undetermined",
+      11870
+    ]
+  ],
+  "refined_5class_mapping": {
+    "refined_regex_patterns": {
+      "NORM": "\\b(?:normal ecg|normal sinus rhythm|within normal limits|borderline normal ecg|normal ecg except for rate)\\b",
+      "MI": "\\b(?:myocardial infarct|infarct|infarction|mi|stemi|nstemi)\\b",
+      "STTC": "\\b(?:st[\\s\\-/]*t|t[\\s\\-]*wave|st\\s+elevation|st\\s+depression|st\\s+abnormality|ischemia|ischaemia|repolarization|nonspecific st|non-specific st|qt\\s+prolong|prolonged qt)\\b",
+      "CD": "\\b(?:bundle branch block|rbbb|lbbb|av block|atrioventricular block|fascicular block|hemiblock|intraventricular conduction|iv conduction defect|ivcd|wpw|wolff-parkinson|pre-?excitation|bifascicular|trifascicular|first degree av|second degree av|third degree av|complete heart block|paced rhythm|pacemaker)\\b",
+      "HYP": "\\b(?:hypertrophy|lvh|rvh|left ventricular hypertrophy|right ventricular hypertrophy|atrial enlargement|lae|rae|biatrial|biventricular)\\b"
+    },
+    "all_records_coverage": {
+      "NORM": 0.1957,
+      "MI": 0.2246,
+      "STTC": 0.3994,
+      "CD": 0.2136,
+      "HYP": 0.1163,
+      "any_5class": 0.8209
+    },
+    "eligible_ge2_ge24h_5class_subjects": 78173,
+    "eligible_ge2_ge24h_5class_records": 580489,
+    "eligible_ge2_ge24h_with_ge2_distinct_carts": 74554,
+    "eligible_ge2_ge24h_earliest_vs_latest_diff_cart": 71200,
+    "eligible_ge2_ge24h_earliest_vs_latest_diff_cart_frac": 0.9108,
+    "eligible_ge6_ge24h_5class_subjects": 31107,
+    "eligible_records_prevalence": {
+      "NORM": 0.2163,
+      "MI": 0.2874,
+      "STTC": 0.5029,
+      "CD": 0.2767,
+      "HYP": 0.1446
+    },
+    "n_unique_carts_in_dataset": 156
+  }
+}

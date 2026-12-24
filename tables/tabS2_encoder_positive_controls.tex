@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{\textbf{Positive control verification across all frozen encoders (3 modalities).} Every encoder is verified via FIT$\to$TEST linear diagnostic probing (L2 logistic regression, $C=1.0$) or official retrieval benchmark replication to confirm faithful weight loading and feature extraction.}
+\label{tab:pos_controls}
+\scriptsize
+\begin{tabular}{llllrr}
+\toprule
+\textbf{Modality} & \textbf{Encoder} & \textbf{Benchmark / Cohort} & \textbf{Dim} & \textbf{Observed} & \textbf{Lit. / Expected Ref.} \\
+\midrule
+CXR & XrayCLIP & C1-b NIH-14 linear probe & 512 & 0.8508 & $\sim$0.83--0.86 (CXR VLM) \\
+CXR & RAD-DINO & C1-b NIH-14 linear probe & 768 & 0.8276 & $\sim$0.82 (P\'erez-Garc\'ia 2025) \\
+CXR & RAD-DINO-MAIRA-2 & C1-b NIH-14 linear probe & 768 & 0.7920 & $\sim$0.79--0.82 (CXR SSL) \\
+CXR & BiomedCLIP & C1-b NIH-14 linear probe & 512 & 0.7529 & $\sim$0.75--0.78 (Bio VLM) \\
+CXR & DINOv2 (base) & C1-b NIH-14 linear probe & 768 & 0.7390 & $\sim$0.73--0.76 (Natural SSL) \\
+CXR & SigLIP (base) & C1-b NIH-14 linear probe & 768 & 0.7295 & $\sim$0.72--0.75 (Natural VLM) \\
+\midrule
+Fundus & RETFound (fixed patch-norm) & GRAPE R@1 / ODIR-8 probe & 1024 & 0.351 / 0.7939 & $\sim$0.389 (Engelmann T1) \\
+Fundus & RETFound (fixed pre-norm) & GRAPE R@1 / ODIR-8 probe & 1024 & 0.605 / 0.8030 & Patch-mean before LN \\
+Fundus & ResNet10t (ImageNet) & GRAPE Tier 1 raw-cos R@1 & 512 & 0.7150 & Engelmann gist baseline \\
+Fundus & DINOv2 (base) & ODIR-8 probe / GRAPE R@1 & 768 & 0.8252 / 0.739 & Natural SSL \\
+Fundus & BiomedCLIP & ODIR-8 probe / GRAPE R@1 & 512 & 0.7879 / 0.599 & Biomedical VLM \\
+\midrule
+ECG & HuBERT-ECG (base) & MIMIC-5 / PTB-XL-5 probe & 768 & 0.8571 / 0.8578 & $\ge 0.78$ (Coppola 2024) \\
+ECG & ResNet1D (PTB-XL frozen) & MIMIC-5 / PTB-XL-5 probe & 512 & 0.8660 / 0.9289 & $\sim$0.92--0.93 (Wagner 2020) \\
+ECG & Transformer1D (PTB-XL frozen) & MIMIC-5 / PTB-XL-5 probe & 256 & 0.8728 / 0.9137 & $\sim$0.90--0.92 (PTB-XL) \\
+ECG & Spec-BiomedCLIP & MIMIC-5 / PTB-XL-5 probe & 512 & 0.7341 / 0.7227 & 2D spectrogram zero-shot \\
+\bottomrule
+\end{tabular}
+\end{table}

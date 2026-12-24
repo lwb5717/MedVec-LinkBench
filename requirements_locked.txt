@@ -1,0 +1,10 @@
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.0
+torch==2.4.0a0+f70bd71a48.nv24.06
+transformers==4.46.3
+matplotlib==3.9.0
+pandas==2.3.3
+pyarrow==14.0.2
+wfdb==4.3.1
+openpyxl==3.1.5

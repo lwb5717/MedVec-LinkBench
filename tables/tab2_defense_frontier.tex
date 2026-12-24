@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering
+\caption{\textbf{Confirmatory post-hoc defense privacy--utility frontier on sealed NIH ChestX-ray14 (\texttt{rad\_dino}) and external MIMIC-IV-ECG (\texttt{ecg\_resnet1d}).} Utility columns report directional changes ($\Delta\text{Diag AUC}$ and $\Delta\text{R@10}$ in percentage points relative to undefended embeddings; negative values denote utility degradation). Adaptive worst AUC is the maximum over CCA, RBF-KCCA, and 3-seed InfoNCE-MLP (same-model for unkeyed; paired cross-key for keyed). The disease-label reference uses provided dataset labels directly (diagnostic AUC $=1.000$ by construction, hence positive $\Delta\text{Diag}$). Isotropic Gaussian perturbation ($\sigma=0.1$) corresponds to analytic Gaussian mechanism $\epsilon=284.4$ at $\Delta_2=2,\delta=10^{-5}$ and does not provide practical differential privacy.}
+\label{tab:defense_frontier}
+\scriptsize
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Post-Hoc Method} & \textbf{$\Delta$Diag (pp)} & \textbf{$\Delta$R@10 (pp)} & \textbf{ZS AUC} & \textbf{Adaptive Worst} & \textbf{DM-Neg InfoNCE} \\
+\midrule
+\multicolumn{6}{l}{\textit{NIH ChestX-ray14 Sealed Holdout (\texttt{rad\_dino}, Undefended Diag AUC $=0.828$, $N_{\text{TEST}}=1{,}236$)}} \\
+Undefended embeddings & $0.00$ & $0.00$ & --- & 0.993 & 0.995 \\
+INLP ($r=128$) & $+0.07$ & $+0.35$ & --- & 0.993 & 0.995 \\
+LEACE & $-0.19$ & $-1.05$ & --- & 0.993 & 0.995 \\
+RLACE ($r=128$) & $+0.08$ & $+0.35$ & --- & 0.993 & 0.995 \\
+PERSON ($r=16$) & $-6.81$ & $-1.17$ & --- & 0.992 & 0.990 \\
+Isotropic Gaussian ($\sigma=0.1$, $\epsilon=284$) & $-12.08$ & $-10.42$ & --- & 0.860 & 0.733 \\
+BioHash (static diff-key) & $-9.70$ & $-6.32$ & 0.511 & 0.963 & 0.947 \\
+IoM-URP (static diff-key) & $-11.61$ & $-2.69$ & 0.502 & 0.970 & 0.937 \\
+Quantized bottleneck Proto (3-seed) & $-3.92$ & $-4.88$ & --- & 0.889 & 0.901 \\
+Quantized bottleneck Keyed-Strong (3-seed) & $-7.93$ & $-5.43$ & 0.546 & 0.707 & 0.641 \\
+Disease-label reference ($Y_{\text{ds}}$) & $+17.25$ & $+42.04$ & --- & 0.585 & 0.502 \\
+\midrule
+\multicolumn{6}{l}{\textit{MIMIC-IV-ECG Strictly Cross-Cart (\texttt{ecg\_resnet1d}, Undefended Diag AUC $=0.866$, $N_{\text{TEST}}=2{,}000$)}} \\
+Undefended embeddings & $0.00$ & $0.00$ & --- & 0.880 & 0.843 \\
+INLP ($r=128$) & $-0.78$ & $-0.20$ & --- & 0.851 & 0.809 \\
+LEACE & $-16.54$ & $+0.62$ & --- & 0.851 & 0.830 \\
+RLACE ($r=128$) & $-0.83$ & $-0.15$ & --- & 0.850 & 0.808 \\
+PERSON ($r=16$) & $-16.55$ & $+0.45$ & --- & 0.841 & 0.813 \\
+Isotropic Gaussian ($\sigma=0.1$, $\epsilon=284$) & $-4.00$ & $-0.15$ & --- & 0.773 & 0.615 \\
+BioHash (static diff-key) & $-1.21$ & $-0.07$ & 0.599 & 0.818 & 0.683 \\
+IoM-URP (static diff-key) & $-2.64$ & $-0.20$ & 0.510 & 0.811 & 0.699 \\
+Quantized bottleneck Proto (3-seed) & $-3.70$ & $-1.22$ & --- & 0.816 & 0.745 \\
+Quantized bottleneck Keyed-Strong (3-seed) & $-2.60$ & $-1.12$ & 0.494 & 0.728 & 0.583 \\
+Disease-label reference ($Y_{\text{ds}}$) & $+13.40$ & $+6.95$ & --- & 0.711 & 0.501 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,78 @@
+{
+ "audit_id": "I2-FT-AUDIT-20261210",
+ "design": "Independent blind re-coding by an isolated model instance with NO access to the primary coding table; stratified 20% of the 303-sample (frame: 303 minus 4 EX-4 minus 3 records without readable full text = G1 197 / G2 97); seed 20261209; G1 40 + G2 20 = 60.",
+ "reliability_label": "independent isolated blind re-coding (NOT human inter-rater reliability; per Defect #3 the manuscript must not label this 'human')",
+ "n": 60,
+ "raw_agreement": 56,
+ "raw_agreement_rate": 0.9333,
+ "cohen_kappa": 0.8396,
+ "per_stratum": {
+  "G1": {
+   "agree": 38,
+   "n": 40,
+   "rate": 0.95
+  },
+  "G2": {
+   "agree": 18,
+   "n": 20,
+   "rate": 0.9
+  }
+ },
+ "confusion_matrix_rows_primary_cols_audit": {
+  "TRUE_REID": {
+   "TRUE_REID": 41,
+   "NOT_TRUE_REID": 3,
+   "UNCLEAR": 0
+  },
+  "NOT_TRUE_REID": {
+   "TRUE_REID": 1,
+   "NOT_TRUE_REID": 14,
+   "UNCLEAR": 0
+  },
+  "UNCLEAR": {
+   "TRUE_REID": 0,
+   "NOT_TRUE_REID": 0,
+   "UNCLEAR": 1
+  }
+ },
+ "disagreements": [
+  {
+   "cand_id": "R2_1384",
+   "stratum": "G1",
+   "primary": "TRUE_REID",
+   "audit": "NOT_TRUE_REID",
+   "adjudication": "PRIMARY CORRECT — 94-page University of Toronto MASc thesis reporting PPG verification EER 0.00–36.09%. Degree theses are eligible (PI ruling on R2_3235); EX-3 does not exclude theses with experimental methods. Audit misapplied non_paper."
+  },
+  {
+   "cand_id": "R2_2192",
+   "stratum": "G1",
+   "primary": "NOT_TRUE_REID",
+   "audit": "TRUE_REID",
+   "adjudication": "AUDIT CORRECT — Table 4 (embedded image, absent from text layer) reports random-forest test accuracy 0.9268 / average 0.9327 for 5-user ECG identification. Primary false-negative corrected."
+  },
+  {
+   "cand_id": "R2_1345",
+   "stratum": "G2",
+   "primary": "TRUE_REID",
+   "audit": "NOT_TRUE_REID",
+   "adjudication": "AUDIT CORRECT — review/chapter compiling prior work; the 2.9% EER is Komeili et al. (2018) in a comparison table; no own experiments. Primary over-call corrected."
+  },
+  {
+   "cand_id": "R2_4402",
+   "stratum": "G2",
+   "primary": "TRUE_REID",
+   "audit": "NOT_TRUE_REID",
+   "adjudication": "AUDIT CORRECT — explicitly a 'Summary and Personal Perspective' of paper [4] with author disclaimer to cite [4]; non-primary summary without own experimental methods (EX-3). Primary over-call corrected."
+  }
+ ],
+ "adjudicated_outcome": {
+  "audit_errors": 1,
+  "primary_errors": 3,
+  "primary_error_rate": 0.05,
+  "primary_error_rate_wilson95": [
+   0.017,
+   0.137
+  ]
+ },
+ "note": "Agreement computed before adjudication. Adjudicated table = I2_FULLTEXT_CODING_ADJUDICATED.csv (3 rows changed). The single-row net effect on the estimate is -0.33pp (64.76% -> 64.43%); unaudited residual misclassification is bounded by the 5.0% (95% CI 1.7-13.7%) audit error rate and disclosed as a limitation."
+}

@@ -1,0 +1,61 @@
+{
+ "source": "I2_FULLTEXT_CODING_ADJUDICATED.csv (3 rows adjudicated after blind audit; 1 audit error rejected)",
+ "layers": {
+  "G1": {
+   "N": 1011,
+   "n": 202,
+   "e_ex4": 2,
+   "m": 200,
+   "unclear_in_m": 5,
+   "x_true": 157,
+   "p_hat": 0.785,
+   "wilson": [
+    0.723,
+    0.8363
+   ]
+  },
+  "G2": {
+   "N": 505,
+   "n": 101,
+   "e_ex4": 2,
+   "m": 99,
+   "unclear_in_m": 0,
+   "x_true": 36,
+   "p_hat": 0.363636,
+   "wilson": [
+    0.2756,
+    0.4618
+   ]
+  },
+  "G3": {
+   "N": 4,
+   "n": 4,
+   "e_ex4": 0,
+   "m": 4,
+   "unclear_in_m": 0,
+   "x_true": 2,
+   "p_hat": 0.5,
+   "wilson": [
+    0.15,
+    0.85
+   ]
+  }
+ },
+ "N_total": 1520,
+ "point_estimate": 0.6443,
+ "se": 0.0226,
+ "ci_normal": [
+  0.6,
+  0.6885
+ ],
+ "ci_wilson": [
+  0.5728,
+  0.7119
+ ],
+ "sensitivity_upper": 0.6609,
+ "n_true": 195,
+ "n_not": 103,
+ "n_uncertain": 9,
+ "n_ex4": 4,
+ "n_coded": 307
+}

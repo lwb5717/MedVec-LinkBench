@@ -1,0 +1,5253 @@
+{
+  "audit_stats": {
+    "n_patients_all": 827,
+    "n_patients_ge8": 627,
+    "nih_fit_pos_triv_cos_p95": 0.7251133322715758,
+    "nih_fit_pos_triv_cos_p99": 0.8264781975746153,
+    "nih_fit_pos_triv_cos_median": 0.25016269087791443,
+    "e3_max_triv_cos_per_pat_median": 0.7790294885635376,
+    "e3_max_triv_cos_per_pat_p90": 0.9272527694702148,
+    "e3_n_B_visits_total": 3108,
+    "e3_n_B_visits_flagged_p99": 505,
+    "e3_frac_B_visits_flagged_p99": 0.1625,
+    "e3_n_B_visits_flagged_p95": 1001,
+    "e3_frac_B_visits_flagged_p95": 0.3221,
+    "e3_cross_hospital_pairs_total": 11832,
+    "e3_cross_hospital_pairs_sameview": 6240,
+    "e3_frac_pairs_sameview": 0.5274,
+    "e3_cross_hospital_pairs_flagged_p99": 700,
+    "e3_followup_gap_min_median_max": [
+      1,
+      4.0,
+      177
+    ],
+    "retained_counts": {
+      "clean99_k3": 646,
+      "clean99_k4": 392,
+      "clean95_k3": 460,
+      "clean95_k4": 236,
+      "strict_xview_k2": 497,
+      "strict_xview_k3": 162
+    }
+  },
+  "chains": {
+    "trivial_imageonly__cosine": {
+      "orig_all_k1_3": {
+        "n_patients": 827,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.04353083434099154,
+              "auc": 0.7199700776750763
+            },
+            "MaxPair": {
+              "rank1": 0.04353083434099154,
+              "auc": 0.7199700776750763
+            },
+            "LogSumExp": {
+              "rank1": 0.04353083434099154,
+              "auc": 0.7199700776750763
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.04353083434099154,
+              "auc": 0.7199700776750763
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.060459492140266025,
+              "auc": 0.8002435946608267
+            },
+            "MaxPair": {
+              "rank1": 0.08343409915356712,
+              "auc": 0.7917309567238859
+            },
+            "LogSumExp": {
+              "rank1": 0.05804111245465538,
+              "auc": 0.798584984380078
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.0471584038694075,
+              "auc": 0.7939136468638651
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.09673518742442563,
+              "auc": 0.8385028882948667
+            },
+            "MaxPair": {
+              "rank1": 0.12091898428053205,
+              "auc": 0.8308978746951408
+            },
+            "LogSumExp": {
+              "rank1": 0.0773881499395405,
+              "auc": 0.8371282765970529
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.06287787182587666,
+              "auc": 0.8292099862099658
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.053204353083434096,
+                "ci95": [
+                  0.03143893591293833,
+                  0.07376058041112454
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.11853281061979049,
+                "ci95": [
+                  0.10145648087694083,
+                  0.13443947609580995
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.07738814993954052,
+                "ci95": [
+                  0.05562273276904474,
+                  0.10157194679564692
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.1109277970200645,
+                "ci95": [
+                  0.09320826172372501,
+                  0.1286352916548334
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.033857315598548966,
+                "ci95": [
+                  0.013301088270858524,
+                  0.05562273276904474
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              },
+              "auc_diff": {
+                "point": 0.11715819892197665,
+                "ci95": [
+                  0.10052115203878778,
+                  0.13297842049942754
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.019347037484885123,
+                "ci95": [
+                  -3.022974607013129e-05,
+                  0.03990326481257558
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.061
+              },
+              "auc_diff": {
+                "point": 0.10923990853488952,
+                "ci95": [
+                  0.09260959563871864,
+                  0.12499663300649097
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "orig_ge8_k1_4": {
+        "n_patients": 627,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.06220095693779904,
+              "auc": 0.7237695604098833
+            },
+            "MaxPair": {
+              "rank1": 0.06220095693779904,
+              "auc": 0.7237695604098833
+            },
+            "LogSumExp": {
+              "rank1": 0.06220095693779904,
+              "auc": 0.7237695604098833
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.06220095693779904,
+              "auc": 0.7237695604098833
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.06060606060606061,
+              "auc": 0.7926940499666244
+            },
+            "MaxPair": {
+              "rank1": 0.08931419457735247,
+              "auc": 0.7853361256757927
+            },
+            "LogSumExp": {
+              "rank1": 0.05901116427432217,
+              "auc": 0.7924902293491497
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.05582137161084529,
+              "auc": 0.7868928056417548
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.10207336523125997,
+              "auc": 0.8280314495212763
+            },
+            "MaxPair": {
+              "rank1": 0.11961722488038277,
+              "auc": 0.8203958196391355
+            },
+            "LogSumExp": {
+              "rank1": 0.08931419457735247,
+              "auc": 0.827027632980214
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.08452950558213716,
+              "auc": 0.8190072916825901
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.13875598086124402,
+              "auc": 0.8500873880897423
+            },
+            "MaxPair": {
+              "rank1": 0.14832535885167464,
+              "auc": 0.8494122322943578
+            },
+            "LogSumExp": {
+              "rank1": 0.11164274322169059,
+              "auc": 0.8468135194215571
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.09409888357256778,
+              "auc": 0.837501464960688
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.07655502392344499,
+                "ci95": [
+                  0.046251993620414676,
+                  0.10845295055821372
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.126317827679859,
+                "ci95": [
+                  0.10751945213018024,
+                  0.14532824036565417
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.0861244019138756,
+                "ci95": [
+                  0.05582137161084529,
+                  0.11642743221690591
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.12564267188447453,
+                "ci95": [
+                  0.10502099352359989,
+                  0.1467937742992392
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.049441786283891544,
+                "ci95": [
+                  0.022328548644338118,
+                  0.07974481658692185
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.12304395901167386,
+                "ci95": [
+                  0.10414800434137915,
+                  0.14178411829748636
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.03189792663476874,
+                "ci95": [
+                  0.004784688995215311,
+                  0.05901116427432217
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.02
+              },
+              "auc_diff": {
+                "point": 0.11373190455080473,
+                "ci95": [
+                  0.09513295473653634,
+                  0.13210136508858555
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_3": {
+        "n_patients": 646,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.017027863777089782,
+              "auc": 0.6797561619507044
+            },
+            "MaxPair": {
+              "rank1": 0.017027863777089782,
+              "auc": 0.6797561619507044
+            },
+            "LogSumExp": {
+              "rank1": 0.017027863777089782,
+              "auc": 0.6797561619507044
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.017027863777089782,
+              "auc": 0.6797561619507044
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.02786377708978328,
+              "auc": 0.7585115319077448
+            },
+            "MaxPair": {
+              "rank1": 0.015479876160990712,
+              "auc": 0.743499652002784
+            },
+            "LogSumExp": {
+              "rank1": 0.02631578947368421,
+              "auc": 0.7581203350373197
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.02476780185758514,
+              "auc": 0.7534451724386205
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.06191950464396285,
+              "auc": 0.7973072215422276
+            },
+            "MaxPair": {
+              "rank1": 0.006191950464396285,
+              "auc": 0.7784097727218183
+            },
+            "LogSumExp": {
+              "rank1": 0.04024767801857585,
+              "auc": 0.7978496172030622
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.034055727554179564,
+              "auc": 0.790390476876185
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.04489164086687307,
+                "ci95": [
+                  0.02321981424148607,
+                  0.06501547987616099
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.11755105959152312,
+                "ci95": [
+                  0.09774155806753543,
+                  0.137157402740778
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": -0.010835913312693497,
+                "ci95": [
+                  -0.02321981424148607,
+                  0.0
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.077
+              },
+              "auc_diff": {
+                "point": 0.0986536107711139,
+                "ci95": [
+                  0.07784355725154203,
+                  0.12058955528355772
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.02321981424148607,
+                "ci95": [
+                  0.006191950464396285,
+                  0.04024767801857585
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.009
+              },
+              "auc_diff": {
+                "point": 0.11809345525235782,
+                "ci95": [
+                  0.09865457076343385,
+                  0.13673002615979069
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.017027863777089782,
+                "ci95": [
+                  0.0,
+                  0.034055727554179564
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.061
+              },
+              "auc_diff": {
+                "point": 0.11063431492548059,
+                "ci95": [
+                  0.09104501163990684,
+                  0.1298713010295917
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_4": {
+        "n_patients": 392,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.03316326530612245,
+              "auc": 0.6857938827704995
+            },
+            "MaxPair": {
+              "rank1": 0.03316326530612245,
+              "auc": 0.6857938827704995
+            },
+            "LogSumExp": {
+              "rank1": 0.03316326530612245,
+              "auc": 0.6857938827704995
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.03316326530612245,
+              "auc": 0.6857938827704995
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.030612244897959183,
+              "auc": 0.7426862049167493
+            },
+            "MaxPair": {
+              "rank1": 0.02295918367346939,
+              "auc": 0.7307009760425909
+            },
+            "LogSumExp": {
+              "rank1": 0.04081632653061224,
+              "auc": 0.7432603476173077
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.03826530612244898,
+              "auc": 0.7373101414478835
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.06377551020408163,
+              "auc": 0.7697100579362179
+            },
+            "MaxPair": {
+              "rank1": 0.012755102040816327,
+              "auc": 0.7525053499660734
+            },
+            "LogSumExp": {
+              "rank1": 0.03826530612244898,
+              "auc": 0.7711780364319641
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.03826530612244898,
+              "auc": 0.763244428206065
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.07653061224489796,
+              "auc": 0.7892048123597264
+            },
+            "MaxPair": {
+              "rank1": 0.007653061224489796,
+              "auc": 0.7741205177723264
+            },
+            "LogSumExp": {
+              "rank1": 0.04846938775510204,
+              "auc": 0.7884088417975885
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.04336734693877551,
+              "auc": 0.7803512709431599
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.04336734693877551,
+                "ci95": [
+                  0.012755102040816327,
+                  0.07397959183673469
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.005
+              },
+              "auc_diff": {
+                "point": 0.10341092958922693,
+                "ci95": [
+                  0.07672422229761475,
+                  0.12764382927083875
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": -0.025510204081632654,
+                "ci95": [
+                  -0.04336734693877551,
+                  -0.007653061224489796
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.009
+              },
+              "auc_diff": {
+                "point": 0.08832663500182691,
+                "ci95": [
+                  0.06045836812986064,
+                  0.11658000156584371
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.015306122448979588,
+                "ci95": [
+                  -0.01020408163265306,
+                  0.04336734693877551
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.268
+              },
+              "auc_diff": {
+                "point": 0.10261495902708906,
+                "ci95": [
+                  0.0766883383788298,
+                  0.12681686805156842
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.010204081632653059,
+                "ci95": [
+                  -0.015306122448979591,
+                  0.03826530612244898
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.47
+              },
+              "auc_diff": {
+                "point": 0.09455738817266046,
+                "ci95": [
+                  0.0678848713398403,
+                  0.11903495093689649
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_3": {
+        "n_patients": 460,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.004347826086956522,
+              "auc": 0.6393577720943449
+            },
+            "MaxPair": {
+              "rank1": 0.004347826086956522,
+              "auc": 0.6393577720943449
+            },
+            "LogSumExp": {
+              "rank1": 0.004347826086956522,
+              "auc": 0.6393577720943449
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.004347826086956522,
+              "auc": 0.6393577720943449
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.010869565217391304,
+              "auc": 0.6991853746329451
+            },
+            "MaxPair": {
+              "rank1": 0.004347826086956522,
+              "auc": 0.6773088945723217
+            },
+            "LogSumExp": {
+              "rank1": 0.015217391304347827,
+              "auc": 0.6966230936819171
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.010869565217391304,
+              "auc": 0.692857819456285
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.01956521739130435,
+              "auc": 0.732281898266553
+            },
+            "MaxPair": {
+              "rank1": 0.002173913043478261,
+              "auc": 0.6927678317703893
+            },
+            "LogSumExp": {
+              "rank1": 0.015217391304347827,
+              "auc": 0.7305958132045088
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.015217391304347827,
+              "auc": 0.7249313251870796
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.015217391304347828,
+                "ci95": [
+                  0.004347826086956522,
+                  0.02826086956521739
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.019
+              },
+              "auc_diff": {
+                "point": 0.09292412617220813,
+                "ci95": [
+                  0.06701631618831105,
+                  0.11728320071990143
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": -0.002173913043478261,
+                "ci95": [
+                  -0.008695652173913044,
+                  0.004347826086956522
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.79
+              },
+              "auc_diff": {
+                "point": 0.0534100596760444,
+                "ci95": [
+                  0.02703727384673676,
+                  0.07878717912285683
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.010869565217391304,
+                "ci95": [
+                  0.0,
+                  0.02391304347826087
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.065
+              },
+              "auc_diff": {
+                "point": 0.09123804111016398,
+                "ci95": [
+                  0.06685753528464523,
+                  0.11497655583972712
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.010869565217391304,
+                "ci95": [
+                  0.0,
+                  0.02391304347826087
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.112
+              },
+              "auc_diff": {
+                "point": 0.08557355309273473,
+                "ci95": [
+                  0.06034266363550252,
+                  0.10958889836127686
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_4": {
+        "n_patients": 236,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.00423728813559322,
+              "auc": 0.6251172015867292
+            },
+            "MaxPair": {
+              "rank1": 0.00423728813559322,
+              "auc": 0.6251172015867292
+            },
+            "LogSumExp": {
+              "rank1": 0.00423728813559322,
+              "auc": 0.6251172015867292
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.00423728813559322,
+              "auc": 0.6251172015867292
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.012711864406779662,
+              "auc": 0.6682113234763793
+            },
+            "MaxPair": {
+              "rank1": 0.012711864406779662,
+              "auc": 0.6507933645870898
+            },
+            "LogSumExp": {
+              "rank1": 0.0211864406779661,
+              "auc": 0.6674359899026325
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.0211864406779661,
+              "auc": 0.6635232600072125
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.025423728813559324,
+              "auc": 0.6976739992787595
+            },
+            "MaxPair": {
+              "rank1": 0.00423728813559322,
+              "auc": 0.6704832311575911
+            },
+            "LogSumExp": {
+              "rank1": 0.012711864406779662,
+              "auc": 0.6962315182113235
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.012711864406779662,
+              "auc": 0.6915073927154707
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.038135593220338986,
+              "auc": 0.7121709340064911
+            },
+            "MaxPair": {
+              "rank1": 0.0,
+              "auc": 0.6711864406779662
+            },
+            "LogSumExp": {
+              "rank1": 0.029661016949152543,
+              "auc": 0.70971871619185
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.029661016949152543,
+              "auc": 0.7063649477100613
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.03389830508474576,
+                "ci95": [
+                  0.00847457627118644,
+                  0.0635593220338983
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              },
+              "auc_diff": {
+                "point": 0.08705373241976189,
+                "ci95": [
+                  0.05262982329606926,
+                  0.11965831229715107
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": -0.00423728813559322,
+                "ci95": [
+                  -0.012711864406779662,
+                  0.0
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.737
+              },
+              "auc_diff": {
+                "point": 0.046069239091236946,
+                "ci95": [
+                  0.007331410025243415,
+                  0.08296159394157954
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.015
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.025423728813559324,
+                "ci95": [
+                  0.00423728813559322,
+                  0.05084745762711865
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.032
+              },
+              "auc_diff": {
+                "point": 0.08460151460512078,
+                "ci95": [
+                  0.05121979805265057,
+                  0.11696222502704645
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.025423728813559324,
+                "ci95": [
+                  0.00423728813559322,
+                  0.05084745762711865
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.032
+              },
+              "auc_diff": {
+                "point": 0.08124774612333208,
+                "ci95": [
+                  0.04862693833393436,
+                  0.11374008294266143
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_2": {
+        "n_patients": 497,
+        "ks": [
+          1,
+          2
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.012072434607645875,
+              "auc": 0.6570958006101123
+            },
+            "MaxPair": {
+              "rank1": 0.012072434607645875,
+              "auc": 0.6570958006101123
+            },
+            "LogSumExp": {
+              "rank1": 0.012072434607645875,
+              "auc": 0.6570958006101123
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.012072434607645875,
+              "auc": 0.6570958006101123
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.014084507042253521,
+              "auc": 0.684863211527228
+            },
+            "MaxPair": {
+              "rank1": 0.022132796780684104,
+              "auc": 0.6759103005127539
+            },
+            "LogSumExp": {
+              "rank1": 0.01006036217303823,
+              "auc": 0.6848023625624716
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.008048289738430584,
+              "auc": 0.6847334004024145
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.002012072434607647,
+                "ci95": [
+                  -0.012072434607645875,
+                  0.014084507042253521
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.873
+              },
+              "auc_diff": {
+                "point": 0.027767410917115654,
+                "ci95": [
+                  0.011187487830207048,
+                  0.045158450704225334
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.004
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.01006036217303823,
+                "ci95": [
+                  -0.002012072434607646,
+                  0.022132796780684104
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.129
+              },
+              "auc_diff": {
+                "point": 0.018814499902641613,
+                "ci95": [
+                  4.411549944829455e-05,
+                  0.03905824057246706
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.049
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": -0.002012072434607645,
+                "ci95": [
+                  -0.014084507042253521,
+                  0.01006036217303823
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.848
+              },
+              "auc_diff": {
+                "point": 0.02770656195235932,
+                "ci95": [
+                  0.010938818394236386,
+                  0.045095167780878825
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.003
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": -0.00402414486921529,
+                "ci95": [
+                  -0.01609657947686117,
+                  0.006036217303822937
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.596
+              },
+              "auc_diff": {
+                "point": 0.02763759979230218,
+                "ci95": [
+                  0.011027657882780558,
+                  0.04483595119101702
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.004
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_3": {
+        "n_patients": 162,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.030864197530864196,
+              "auc": 0.6608388927229507
+            },
+            "MaxPair": {
+              "rank1": 0.030864197530864196,
+              "auc": 0.6608388927229507
+            },
+            "LogSumExp": {
+              "rank1": 0.030864197530864196,
+              "auc": 0.6608388927229507
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.030864197530864196,
+              "auc": 0.6608388927229507
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.037037037037037035,
+              "auc": 0.6749098995475807
+            },
+            "MaxPair": {
+              "rank1": 0.030864197530864196,
+              "auc": 0.6730312092630932
+            },
+            "LogSumExp": {
+              "rank1": 0.030864197530864196,
+              "auc": 0.6786289394985048
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.024691358024691357,
+              "auc": 0.6798174986580783
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.037037037037037035,
+              "auc": 0.7096848401196226
+            },
+            "MaxPair": {
+              "rank1": 0.04938271604938271,
+              "auc": 0.7064642282033586
+            },
+            "LogSumExp": {
+              "rank1": 0.04938271604938271,
+              "auc": 0.7136339237788513
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.04938271604938271,
+              "auc": 0.7127904301817345
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.006172839506172839,
+                "ci95": [
+                  -0.030864197530864196,
+                  0.043209876543209874
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.873
+              },
+              "auc_diff": {
+                "point": 0.04884594739667192,
+                "ci95": [
+                  0.020391457710298284,
+                  0.07875546353807221
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.018518518518518517,
+                "ci95": [
+                  -0.012345679012345678,
+                  0.05555555555555555
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.389
+              },
+              "auc_diff": {
+                "point": 0.045625335480407925,
+                "ci95": [
+                  0.012192316540142613,
+                  0.08182271298213324
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.007
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.018518518518518517,
+                "ci95": [
+                  -0.018518518518518517,
+                  0.06172839506172839
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.444
+              },
+              "auc_diff": {
+                "point": 0.052795031055900554,
+                "ci95": [
+                  0.024691358024691364,
+                  0.08243520435549422
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.018518518518518517,
+                "ci95": [
+                  -0.018518518518518517,
+                  0.06172839506172839
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.444
+              },
+              "auc_diff": {
+                "point": 0.05195153745878378,
+                "ci95": [
+                  0.02296507169695575,
+                  0.08163676098458701
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      }
+    },
+    "trivial_imageonly__cca": {
+      "orig_all_k1_3": {
+        "n_patients": 827,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.03143893591293833,
+              "auc": 0.7222201076852358
+            },
+            "MaxPair": {
+              "rank1": 0.03143893591293833,
+              "auc": 0.7222201076852358
+            },
+            "LogSumExp": {
+              "rank1": 0.03143893591293833,
+              "auc": 0.7222201076852358
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.03143893591293833,
+              "auc": 0.7222201076852358
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.07859733978234583,
+              "auc": 0.81293716018984
+            },
+            "MaxPair": {
+              "rank1": 0.05199516324062878,
+              "auc": 0.8038579889972508
+            },
+            "LogSumExp": {
+              "rank1": 0.06287787182587666,
+              "auc": 0.8138367330208373
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.05804111245465538,
+              "auc": 0.8110370047225745
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.09673518742442563,
+              "auc": 0.8543936337472295
+            },
+            "MaxPair": {
+              "rank1": 0.0761789600967352,
+              "auc": 0.8434421213815799
+            },
+            "LogSumExp": {
+              "rank1": 0.09068923821039904,
+              "auc": 0.8560171101826667
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.08827085852478839,
+              "auc": 0.8522490052730046
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.0652962515114873,
+                "ci95": [
+                  0.04470979443772673,
+                  0.08706166868198308
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.13217352606199373,
+                "ci95": [
+                  0.11551426434119648,
+                  0.14859783019226996
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.04474002418379686,
+                "ci95": [
+                  0.02781136638452237,
+                  0.06287787182587666
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.12122201369634411,
+                "ci95": [
+                  0.10279745923741987,
+                  0.13937091386059475
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.05925030229746071,
+                "ci95": [
+                  0.03869407496977025,
+                  0.07980652962515115
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.13379700249743087,
+                "ci95": [
+                  0.11690915119557545,
+                  0.1503559131725569
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.05683192261185006,
+                "ci95": [
+                  0.036275695284159616,
+                  0.0773881499395405
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.1300288975877688,
+                "ci95": [
+                  0.11328725431926708,
+                  0.14644405227916177
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "orig_ge8_k1_4": {
+        "n_patients": 627,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.03349282296650718,
+              "auc": 0.7146434922624598
+            },
+            "MaxPair": {
+              "rank1": 0.03349282296650718,
+              "auc": 0.7146434922624598
+            },
+            "LogSumExp": {
+              "rank1": 0.03349282296650718,
+              "auc": 0.7146434922624598
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.03349282296650718,
+              "auc": 0.7146434922624598
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.08133971291866028,
+              "auc": 0.8008239448461408
+            },
+            "MaxPair": {
+              "rank1": 0.05741626794258373,
+              "auc": 0.7917819527034258
+            },
+            "LogSumExp": {
+              "rank1": 0.06220095693779904,
+              "auc": 0.801986996244605
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.06220095693779904,
+              "auc": 0.7992494305761499
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.09888357256778309,
+              "auc": 0.840561321980525
+            },
+            "MaxPair": {
+              "rank1": 0.08771929824561403,
+              "auc": 0.8292798508033081
+            },
+            "LogSumExp": {
+              "rank1": 0.10047846889952153,
+              "auc": 0.8424211851149804
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.09569377990430622,
+              "auc": 0.8388339422474281
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.11961722488038277,
+              "auc": 0.8697866507686585
+            },
+            "MaxPair": {
+              "rank1": 0.10207336523125997,
+              "auc": 0.8531064809860843
+            },
+            "LogSumExp": {
+              "rank1": 0.12121212121212122,
+              "auc": 0.8708388747063709
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.12280701754385964,
+              "auc": 0.86668093410989
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.0861244019138756,
+                "ci95": [
+                  0.06060606060606061,
+                  0.11323763955342903
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.15514315850619864,
+                "ci95": [
+                  0.136508858553587,
+                  0.17592910354596913
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.0685805422647528,
+                "ci95": [
+                  0.044657097288676235,
+                  0.09250398724082935
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.1384629887236245,
+                "ci95": [
+                  0.11600061910512563,
+                  0.16166987684139192
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.08771929824561403,
+                "ci95": [
+                  0.06220095693779904,
+                  0.11642743221690591
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.15619538244391107,
+                "ci95": [
+                  0.1371477088014838,
+                  0.17658629764943867
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.08931419457735246,
+                "ci95": [
+                  0.06220095693779904,
+                  0.11642743221690591
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.15203744184743018,
+                "ci95": [
+                  0.13352530687741715,
+                  0.17225510952810422
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_3": {
+        "n_patients": 646,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.020123839009287926,
+              "auc": 0.689828881368949
+            },
+            "MaxPair": {
+              "rank1": 0.020123839009287926,
+              "auc": 0.689828881368949
+            },
+            "LogSumExp": {
+              "rank1": 0.020123839009287926,
+              "auc": 0.689828881368949
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.020123839009287926,
+              "auc": 0.689828881368949
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.047987616099071206,
+              "auc": 0.7809849521203831
+            },
+            "MaxPair": {
+              "rank1": 0.03560371517027864,
+              "auc": 0.7671034631722946
+            },
+            "LogSumExp": {
+              "rank1": 0.04024767801857585,
+              "auc": 0.7813941488468091
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.04024767801857585,
+              "auc": 0.7791153670770633
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.07894736842105263,
+              "auc": 0.8206662346701227
+            },
+            "MaxPair": {
+              "rank1": 0.05263157894736842,
+              "auc": 0.8006167950656395
+            },
+            "LogSumExp": {
+              "rank1": 0.06656346749226007,
+              "auc": 0.8219862241102072
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.06191950464396285,
+              "auc": 0.8186814505483957
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.058823529411764705,
+                "ci95": [
+                  0.03715170278637771,
+                  0.08204334365325078
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.13083735330117363,
+                "ci95": [
+                  0.10916474668202653,
+                  0.15098333213334297
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.032507739938080496,
+                "ci95": [
+                  0.015479876160990712,
+                  0.05108359133126935
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.1107879136966905,
+                "ci95": [
+                  0.08831617347061227,
+                  0.1333729930160559
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.046439628482972145,
+                "ci95": [
+                  0.026277089783281735,
+                  0.0696594427244582
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.13215734274125812,
+                "ci95": [
+                  0.11044687642498863,
+                  0.15267219862241102
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.04179566563467492,
+                "ci95": [
+                  0.020123839009287926,
+                  0.06501547987616099
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.12885256917944665,
+                "ci95": [
+                  0.10731154150766797,
+                  0.14877132982936142
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_4": {
+        "n_patients": 392,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.030612244897959183,
+              "auc": 0.6688762461506342
+            },
+            "MaxPair": {
+              "rank1": 0.030612244897959183,
+              "auc": 0.6688762461506342
+            },
+            "LogSumExp": {
+              "rank1": 0.030612244897959183,
+              "auc": 0.6688762461506342
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.030612244897959183,
+              "auc": 0.6688762461506342
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.05612244897959184,
+              "auc": 0.7538036953911998
+            },
+            "MaxPair": {
+              "rank1": 0.03571428571428571,
+              "auc": 0.740885484628634
+            },
+            "LogSumExp": {
+              "rank1": 0.04336734693877551,
+              "auc": 0.7544006733128035
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.04336734693877551,
+              "auc": 0.7516832820084556
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.07397959183673469,
+              "auc": 0.7904379142961532
+            },
+            "MaxPair": {
+              "rank1": 0.05612244897959184,
+              "auc": 0.7755036797327628
+            },
+            "LogSumExp": {
+              "rank1": 0.07397959183673469,
+              "auc": 0.7919058927918995
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.06887755102040816,
+              "auc": 0.7886959131478679
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.10204081632653061,
+              "auc": 0.8186361501122188
+            },
+            "MaxPair": {
+              "rank1": 0.058673469387755105,
+              "auc": 0.7915274805574403
+            },
+            "LogSumExp": {
+              "rank1": 0.08928571428571429,
+              "auc": 0.8196539485359362
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.08928571428571429,
+              "auc": 0.8160720810063156
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.07142857142857142,
+                "ci95": [
+                  0.03826530612244898,
+                  0.10459183673469388
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.14975990396158456,
+                "ci95": [
+                  0.1215998355864085,
+                  0.17711405214259615
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.028061224489795922,
+                "ci95": [
+                  0.00510204081632653,
+                  0.05102040816326531
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.018
+              },
+              "auc_diff": {
+                "point": 0.12265123440680603,
+                "ci95": [
+                  0.09288568688344902,
+                  0.15366162769455607
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.058673469387755105,
+                "ci95": [
+                  0.025510204081632654,
+                  0.09183673469387756
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              },
+              "auc_diff": {
+                "point": 0.15077770238530197,
+                "ci95": [
+                  0.12347786940863303,
+                  0.17839151965133876
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.058673469387755105,
+                "ci95": [
+                  0.025510204081632654,
+                  0.09183673469387756
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              },
+              "auc_diff": {
+                "point": 0.14719583485568133,
+                "ci95": [
+                  0.11951873140560575,
+                  0.17441003575343178
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_3": {
+        "n_patients": 460,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.017391304347826087,
+              "auc": 0.6566069906223359
+            },
+            "MaxPair": {
+              "rank1": 0.017391304347826087,
+              "auc": 0.6566069906223359
+            },
+            "LogSumExp": {
+              "rank1": 0.017391304347826087,
+              "auc": 0.6566069906223359
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.017391304347826087,
+              "auc": 0.6566069906223359
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.041304347826086954,
+              "auc": 0.7399261153736857
+            },
+            "MaxPair": {
+              "rank1": 0.02826086956521739,
+              "auc": 0.7215023207350574
+            },
+            "LogSumExp": {
+              "rank1": 0.03695652173913044,
+              "auc": 0.7398077105238231
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.030434782608695653,
+              "auc": 0.7382400303116415
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.06086956521739131,
+              "auc": 0.7743393009377664
+            },
+            "MaxPair": {
+              "rank1": 0.03260869565217391,
+              "auc": 0.7489343563512362
+            },
+            "LogSumExp": {
+              "rank1": 0.06086956521739131,
+              "auc": 0.7749455337690632
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.06086956521739131,
+              "auc": 0.7724021975940135
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.043478260869565216,
+                "ci95": [
+                  0.01956521739130435,
+                  0.06739130434782609
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              },
+              "auc_diff": {
+                "point": 0.11773231031543052,
+                "ci95": [
+                  0.09251053803163777,
+                  0.1428537936913896
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.015217391304347825,
+                "ci95": [
+                  -0.002173913043478261,
+                  0.03266304347826057
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.125
+              },
+              "auc_diff": {
+                "point": 0.09232736572890032,
+                "ci95": [
+                  0.06427429667519181,
+                  0.12028393482997063
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.043478260869565216,
+                "ci95": [
+                  0.01956521739130435,
+                  0.06956521739130435
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              },
+              "auc_diff": {
+                "point": 0.11833854314672732,
+                "ci95": [
+                  0.0932981670929241,
+                  0.14346938050582556
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.043478260869565216,
+                "ci95": [
+                  0.01956521739130435,
+                  0.06956521739130435
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              },
+              "auc_diff": {
+                "point": 0.11579520697167767,
+                "ci95": [
+                  0.09087891920053048,
+                  0.14054383347541913
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_4": {
+        "n_patients": 236,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.01694915254237288,
+              "auc": 0.6327984132708258
+            },
+            "MaxPair": {
+              "rank1": 0.01694915254237288,
+              "auc": 0.6327984132708258
+            },
+            "LogSumExp": {
+              "rank1": 0.01694915254237288,
+              "auc": 0.6327984132708258
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.01694915254237288,
+              "auc": 0.6327984132708258
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.0423728813559322,
+              "auc": 0.7038045438153623
+            },
+            "MaxPair": {
+              "rank1": 0.03389830508474576,
+              "auc": 0.6870897944464478
+            },
+            "LogSumExp": {
+              "rank1": 0.05084745762711865,
+              "auc": 0.7035160476018751
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.046610169491525424,
+              "auc": 0.7022538766678689
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.0847457627118644,
+              "auc": 0.7381536242336819
+            },
+            "MaxPair": {
+              "rank1": 0.038135593220338986,
+              "auc": 0.726289217454021
+            },
+            "LogSumExp": {
+              "rank1": 0.08050847457627118,
+              "auc": 0.7407500901550668
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.07203389830508475,
+              "auc": 0.7377208799134511
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.07627118644067797,
+              "auc": 0.7610169491525425
+            },
+            "MaxPair": {
+              "rank1": 0.05508474576271186,
+              "auc": 0.7303822574828704
+            },
+            "LogSumExp": {
+              "rank1": 0.07627118644067797,
+              "auc": 0.7619365308330329
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.08050847457627118,
+              "auc": 0.7602776776054814
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.05932203389830509,
+                "ci95": [
+                  0.025423728813559324,
+                  0.09745762711864407
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              },
+              "auc_diff": {
+                "point": 0.12821853588171672,
+                "ci95": [
+                  0.09098359177785792,
+                  0.16314686260367836
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.03813559322033898,
+                "ci95": [
+                  0.00847457627118644,
+                  0.06779661016949153
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.007
+              },
+              "auc_diff": {
+                "point": 0.09758384421204469,
+                "ci95": [
+                  0.05499188604399567,
+                  0.14032545979084018
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": false,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.05932203389830509,
+                "ci95": [
+                  0.025423728813559324,
+                  0.09745762711864407
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              },
+              "auc_diff": {
+                "point": 0.12913811756220717,
+                "ci95": [
+                  0.09170483231157592,
+                  0.16345699603317698
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.0635593220338983,
+                "ci95": [
+                  0.025423728813559324,
+                  0.1016949152542373
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              },
+              "auc_diff": {
+                "point": 0.12747926433465562,
+                "ci95": [
+                  0.09030742877749727,
+                  0.16204291381175615
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_2": {
+        "n_patients": 497,
+        "ks": [
+          1,
+          2
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.03420523138832998,
+              "auc": 0.6902098072304798
+            },
+            "MaxPair": {
+              "rank1": 0.03420523138832998,
+              "auc": 0.6902098072304798
+            },
+            "LogSumExp": {
+              "rank1": 0.03420523138832998,
+              "auc": 0.6902098072304798
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.03420523138832998,
+              "auc": 0.6902098072304798
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.06438631790744467,
+              "auc": 0.7405684104627767
+            },
+            "MaxPair": {
+              "rank1": 0.03822937625754527,
+              "auc": 0.7275872979814371
+            },
+            "LogSumExp": {
+              "rank1": 0.05835010060362173,
+              "auc": 0.7421951061205946
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.060362173038229376,
+              "auc": 0.7416068994612838
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.03018108651911469,
+                "ci95": [
+                  0.01006036217303823,
+                  0.05030181086519115
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.007
+              },
+              "auc_diff": {
+                "point": 0.050358603232296906,
+                "ci95": [
+                  0.034184948400077894,
+                  0.06729266729408705
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.00402414486921529,
+                "ci95": [
+                  -0.014084507042253521,
+                  0.022132796780684104
+                ],
+                "ci_excludes_zero": false,
+                "p_boot": 0.751
+              },
+              "auc_diff": {
+                "point": 0.03737749075095731,
+                "ci95": [
+                  0.019649043454274026,
+                  0.05712947037061074
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.02414486921529175,
+                "ci95": [
+                  0.004024144869215292,
+                  0.04426559356136821
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.016
+              },
+              "auc_diff": {
+                "point": 0.05198529889011483,
+                "ci95": [
+                  0.03617085577984033,
+                  0.06892270964496656
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.026156941649899394,
+                "ci95": [
+                  0.006036217303822937,
+                  0.04627766599597585
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.015
+              },
+              "auc_diff": {
+                "point": 0.05139709223080402,
+                "ci95": [
+                  0.03577888703186865,
+                  0.06799161906925422
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_3": {
+        "n_patients": 162,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.037037037037037035,
+              "auc": 0.6665516448125144
+            },
+            "MaxPair": {
+              "rank1": 0.037037037037037035,
+              "auc": 0.6665516448125144
+            },
+            "LogSumExp": {
+              "rank1": 0.037037037037037035,
+              "auc": 0.6665516448125144
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.037037037037037035,
+              "auc": 0.6665516448125144
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.08024691358024691,
+              "auc": 0.7081895560156429
+            },
+            "MaxPair": {
+              "rank1": 0.07407407407407407,
+              "auc": 0.7062725251131048
+            },
+            "LogSumExp": {
+              "rank1": 0.08024691358024691,
+              "auc": 0.7137106050149529
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.08024691358024691,
+              "auc": 0.7132505175983437
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.13580246913580246,
+              "auc": 0.7442297369833601
+            },
+            "MaxPair": {
+              "rank1": 0.10493827160493827,
+              "auc": 0.742466068553025
+            },
+            "LogSumExp": {
+              "rank1": 0.14814814814814814,
+              "auc": 0.7492523579480102
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1419753086419753,
+              "auc": 0.7488689517675025
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.09876543209876543,
+                "ci95": [
+                  0.04938271604938271,
+                  0.15432098765432098
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.07767809217084576,
+                "ci95": [
+                  0.04378019323671497,
+                  0.11187888198757762
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.06790123456790123,
+                "ci95": [
+                  0.018518518518518517,
+                  0.11728395061728394
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.005
+              },
+              "auc_diff": {
+                "point": 0.0759144237405106,
+                "ci95": [
+                  0.03956560079748485,
+                  0.11253067249444058
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1111111111111111,
+                "ci95": [
+                  0.06172839506172839,
+                  0.16666666666666666
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08270071313549576,
+                "ci95": [
+                  0.04876543209876543,
+                  0.11656027145157577
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.10493827160493827,
+                "ci95": [
+                  0.05555555555555555,
+                  0.16049382716049382
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08231730695498807,
+                "ci95": [
+                  0.04842324208266237,
+                  0.11633022774327118
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      }
+    },
+    "rad_dino_maira2_to_rad_dino": {
+      "orig_all_k1_3": {
+        "n_patients": 827,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.1656590084643289,
+              "auc": 0.9273446718059676
+            },
+            "MaxPair": {
+              "rank1": 0.1656590084643289,
+              "auc": 0.9273446718059676
+            },
+            "LogSumExp": {
+              "rank1": 0.1656590084643289,
+              "auc": 0.9273446718059676
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1656590084643289,
+              "auc": 0.9273446718059676
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.3675937122128174,
+              "auc": 0.9713439574177796
+            },
+            "MaxPair": {
+              "rank1": 0.27327690447400244,
+              "auc": 0.9629235458247817
+            },
+            "LogSumExp": {
+              "rank1": 0.3482466747279323,
+              "auc": 0.9709501655682461
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3422007255139057,
+              "auc": 0.9701567262282939
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.48972188633615477,
+              "auc": 0.9821900682474944
+            },
+            "MaxPair": {
+              "rank1": 0.3422007255139057,
+              "auc": 0.9737828318464885
+            },
+            "LogSumExp": {
+              "rank1": 0.4619105199516324,
+              "auc": 0.981502030443477
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.4546553808948005,
+              "auc": 0.9808842603300824
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.32406287787182586,
+                "ci95": [
+                  0.28657799274486095,
+                  0.3615477629987908
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05484539644152686,
+                "ci95": [
+                  0.047161734265161,
+                  0.06300417068022053
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.17654171704957677,
+                "ci95": [
+                  0.1414752116082225,
+                  0.21042926239419574
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.046438160040520926,
+                "ci95": [
+                  0.038324693823177214,
+                  0.05467367977256688
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.2962515114873035,
+                "ci95": [
+                  0.26118500604594924,
+                  0.33373639661426846
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05415735863750937,
+                "ci95": [
+                  0.046471500595811475,
+                  0.06229263711715091
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.2889963724304716,
+                "ci95": [
+                  0.2539298669891173,
+                  0.3252720677146312
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05353958852411478,
+                "ci95": [
+                  0.04589182874592667,
+                  0.061576785018928354
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "orig_ge8_k1_4": {
+        "n_patients": 627,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.1850079744816587,
+              "auc": 0.929118832515503
+            },
+            "MaxPair": {
+              "rank1": 0.1850079744816587,
+              "auc": 0.929118832515503
+            },
+            "LogSumExp": {
+              "rank1": 0.1850079744816587,
+              "auc": 0.929118832515503
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1850079744816587,
+              "auc": 0.929118832515503
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.38596491228070173,
+              "auc": 0.9707695756964295
+            },
+            "MaxPair": {
+              "rank1": 0.2807017543859649,
+              "auc": 0.9602269542575579
+            },
+            "LogSumExp": {
+              "rank1": 0.36363636363636365,
+              "auc": 0.9700918721433267
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3524720893141946,
+              "auc": 0.969391238770758
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.48484848484848486,
+              "auc": 0.9797045620149707
+            },
+            "MaxPair": {
+              "rank1": 0.3572567783094099,
+              "auc": 0.9702676674258987
+            },
+            "LogSumExp": {
+              "rank1": 0.45454545454545453,
+              "auc": 0.9788638019678879
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.4529505582137161,
+              "auc": 0.9782701744194934
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.5534290271132376,
+              "auc": 0.9865554825198343
+            },
+            "MaxPair": {
+              "rank1": 0.4178628389154705,
+              "auc": 0.9777224065100306
+            },
+            "LogSumExp": {
+              "rank1": 0.5279106858054227,
+              "auc": 0.9856765061069751
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.5199362041467305,
+              "auc": 0.9852000754136284
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.36842105263157887,
+                "ci95": [
+                  0.3269537480063796,
+                  0.4130781499202552
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05743665000433129,
+                "ci95": [
+                  0.04855083540975589,
+                  0.06698838477256168
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.2328548644338118,
+                "ci95": [
+                  0.19138755980861244,
+                  0.27751196172248804
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.04860357399452764,
+                "ci95": [
+                  0.0389727950430826,
+                  0.05848473383575118
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.34290271132376393,
+                "ci95": [
+                  0.3014354066985646,
+                  0.38596491228070173
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.056557673591472124,
+                "ci95": [
+                  0.047719247290459677,
+                  0.06607380344558755
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.33492822966507174,
+                "ci95": [
+                  0.29505582137161085,
+                  0.37799043062200954
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05608124289812544,
+                "ci95": [
+                  0.04729638320314293,
+                  0.06561571660781344
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_3": {
+        "n_patients": 646,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.16408668730650156,
+              "auc": 0.9185974512203902
+            },
+            "MaxPair": {
+              "rank1": 0.16408668730650156,
+              "auc": 0.9185974512203902
+            },
+            "LogSumExp": {
+              "rank1": 0.16408668730650156,
+              "auc": 0.9185974512203902
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.16408668730650156,
+              "auc": 0.9185974512203902
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.3591331269349845,
+              "auc": 0.9659322725418197
+            },
+            "MaxPair": {
+              "rank1": 0.24303405572755418,
+              "auc": 0.9564955480356157
+            },
+            "LogSumExp": {
+              "rank1": 0.3328173374613003,
+              "auc": 0.9655722754217966
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3281733746130031,
+              "auc": 0.9646962824297405
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.47832817337461303,
+              "auc": 0.9788201694386444
+            },
+            "MaxPair": {
+              "rank1": 0.3219814241486068,
+              "auc": 0.9688938488492091
+            },
+            "LogSumExp": {
+              "rank1": 0.44272445820433437,
+              "auc": 0.9782849737202103
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.43962848297213625,
+              "auc": 0.9775385796913625
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.3142414860681115,
+                "ci95": [
+                  0.2739938080495356,
+                  0.35452786377708956
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.0602227182182542,
+                "ci95": [
+                  0.050941752465980296,
+                  0.07003197974416206
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.15789473684210525,
+                "ci95": [
+                  0.12074303405572756,
+                  0.19659442724458204
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05029639762881899,
+                "ci95": [
+                  0.04049229606163151,
+                  0.06065579475364201
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.2786377708978328,
+                "ci95": [
+                  0.23993808049535603,
+                  0.3188854489164087
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05968752249982012,
+                "ci95": [
+                  0.05059243526051793,
+                  0.06951586387308899
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.2755417956656347,
+                "ci95": [
+                  0.23684210526315788,
+                  0.3157894736842105
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.058941128470972326,
+                "ci95": [
+                  0.04991624067007467,
+                  0.06864761081911343
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_4": {
+        "n_patients": 392,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.2066326530612245,
+              "auc": 0.9190850253144736
+            },
+            "MaxPair": {
+              "rank1": 0.2066326530612245,
+              "auc": 0.9190850253144736
+            },
+            "LogSumExp": {
+              "rank1": 0.2066326530612245,
+              "auc": 0.9190850253144736
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2066326530612245,
+              "auc": 0.9190850253144736
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.3903061224489796,
+              "auc": 0.9653165614071715
+            },
+            "MaxPair": {
+              "rank1": 0.2755102040816326,
+              "auc": 0.9532399916488334
+            },
+            "LogSumExp": {
+              "rank1": 0.38010204081632654,
+              "auc": 0.9646249804269534
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3673469387755102,
+              "auc": 0.9640182159820451
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.4846938775510204,
+              "auc": 0.9743788819875776
+            },
+            "MaxPair": {
+              "rank1": 0.3469387755102041,
+              "auc": 0.9616564016911112
+            },
+            "LogSumExp": {
+              "rank1": 0.45918367346938777,
+              "auc": 0.9735894357743097
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.45918367346938777,
+              "auc": 0.9730152930737512
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.5612244897959183,
+              "auc": 0.9820319432120674
+            },
+            "MaxPair": {
+              "rank1": 0.3979591836734694,
+              "auc": 0.9719974946500339
+            },
+            "LogSumExp": {
+              "rank1": 0.548469387755102,
+              "auc": 0.9813925570228093
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.5382653061224489,
+              "auc": 0.9809162795553004
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.35459183673469385,
+                "ci95": [
+                  0.3010204081632653,
+                  0.40816326530612246
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06294691789759388,
+                "ci95": [
+                  0.051059391147763464,
+                  0.07578438984289367
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1913265306122449,
+                "ci95": [
+                  0.1377551020408163,
+                  0.24744897959183673
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.052912469335560375,
+                "ci95": [
+                  0.04009212380604415,
+                  0.0663924265358317
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.34183673469387754,
+                "ci95": [
+                  0.288265306122449,
+                  0.39540816326530615
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.062307531708335695,
+                "ci95": [
+                  0.05028951798110549,
+                  0.0751743632235503
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.33163265306122447,
+                "ci95": [
+                  0.2780612244897959,
+                  0.3826530612244898
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.061831254240826805,
+                "ci95": [
+                  0.04993687692468293,
+                  0.07452796335925675
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_3": {
+        "n_patients": 460,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.18478260869565216,
+              "auc": 0.9125272331154686
+            },
+            "MaxPair": {
+              "rank1": 0.18478260869565216,
+              "auc": 0.9125272331154686
+            },
+            "LogSumExp": {
+              "rank1": 0.18478260869565216,
+              "auc": 0.9125272331154686
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.18478260869565216,
+              "auc": 0.9125272331154686
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.34130434782608693,
+              "auc": 0.9618831107322156
+            },
+            "MaxPair": {
+              "rank1": 0.24782608695652175,
+              "auc": 0.952761201098797
+            },
+            "LogSumExp": {
+              "rank1": 0.33695652173913043,
+              "auc": 0.9619257364781661
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3239130434782609,
+              "auc": 0.9604811973098418
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.4673913043478261,
+              "auc": 0.9747939755612391
+            },
+            "MaxPair": {
+              "rank1": 0.34347826086956523,
+              "auc": 0.9626645827413091
+            },
+            "LogSumExp": {
+              "rank1": 0.43478260869565216,
+              "auc": 0.974140380789997
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.43043478260869567,
+              "auc": 0.9734299516908212
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.28260869565217395,
+                "ci95": [
+                  0.23695652173913043,
+                  0.3282608695652174
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06226674244577057,
+                "ci95": [
+                  0.051103414795870036,
+                  0.07402777777777776
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.15869565217391307,
+                "ci95": [
+                  0.11304347826086956,
+                  0.20217391304347826
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05013734962584049,
+                "ci95": [
+                  0.03791785071516529,
+                  0.06299777398882256
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.25,
+                "ci95": [
+                  0.20652173913043478,
+                  0.2956521739130435
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06161314767452841,
+                "ci95": [
+                  0.05028843421426541,
+                  0.07351591361182153
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.2456521739130435,
+                "ci95": [
+                  0.19994565217391305,
+                  0.29347826086956524
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06090271857535268,
+                "ci95": [
+                  0.04974874490859145,
+                  0.07257802879605947
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_4": {
+        "n_patients": 236,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.2330508474576271,
+              "auc": 0.9182473855030653
+            },
+            "MaxPair": {
+              "rank1": 0.2330508474576271,
+              "auc": 0.9182473855030653
+            },
+            "LogSumExp": {
+              "rank1": 0.2330508474576271,
+              "auc": 0.9182473855030653
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2330508474576271,
+              "auc": 0.9182473855030653
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.4194915254237288,
+              "auc": 0.9616840966462316
+            },
+            "MaxPair": {
+              "rank1": 0.3177966101694915,
+              "auc": 0.9456004327443202
+            },
+            "LogSumExp": {
+              "rank1": 0.4110169491525424,
+              "auc": 0.9610530111792284
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3983050847457627,
+              "auc": 0.9607464839523981
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.4915254237288136,
+              "auc": 0.9703389830508474
+            },
+            "MaxPair": {
+              "rank1": 0.3983050847457627,
+              "auc": 0.9551749008294266
+            },
+            "LogSumExp": {
+              "rank1": 0.461864406779661,
+              "auc": 0.9690768121168412
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.461864406779661,
+              "auc": 0.9689505950234404
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.5508474576271186,
+              "auc": 0.9772628921745402
+            },
+            "MaxPair": {
+              "rank1": 0.4152542372881356,
+              "auc": 0.964406779661017
+            },
+            "LogSumExp": {
+              "rank1": 0.5550847457627118,
+              "auc": 0.976253155427335
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.5550847457627118,
+              "auc": 0.975838442120447
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.3177966101694915,
+                "ci95": [
+                  0.24989406779661016,
+                  0.3898305084745763
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05901550667147493,
+                "ci95": [
+                  0.04374053371799494,
+                  0.07673999278759466
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1822033898305085,
+                "ci95": [
+                  0.11440677966101695,
+                  0.2584745762711864
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.04615939415795167,
+                "ci95": [
+                  0.029588442120447173,
+                  0.06597683014785428
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.3220338983050847,
+                "ci95": [
+                  0.2542372881355932,
+                  0.3898305084745763
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05800576992426976,
+                "ci95": [
+                  0.04271501983411467,
+                  0.07569464478903715
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.3220338983050847,
+                "ci95": [
+                  0.2542372881355932,
+                  0.3899364406779655
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.05759105661738173,
+                "ci95": [
+                  0.042298954201226126,
+                  0.07518977641543455
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_2": {
+        "n_patients": 497,
+        "ks": [
+          1,
+          2
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.2414486921529175,
+              "auc": 0.9292975595508536
+            },
+            "MaxPair": {
+              "rank1": 0.2414486921529175,
+              "auc": 0.9292975595508536
+            },
+            "LogSumExp": {
+              "rank1": 0.2414486921529175,
+              "auc": 0.9292975595508536
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2414486921529175,
+              "auc": 0.9292975595508536
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.39436619718309857,
+              "auc": 0.9609917569935744
+            },
+            "MaxPair": {
+              "rank1": 0.32595573440643866,
+              "auc": 0.9573692152917505
+            },
+            "LogSumExp": {
+              "rank1": 0.3762575452716298,
+              "auc": 0.9606956253650938
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.37424547283702214,
+              "auc": 0.9595962874018303
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.15291750503018106,
+                "ci95": [
+                  0.11267605633802817,
+                  0.19114688128772636
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.03169419744272084,
+                "ci95": [
+                  0.023856546537288234,
+                  0.039364006620367334
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.08450704225352115,
+                "ci95": [
+                  0.04426559356136821,
+                  0.12278672032193132
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.028071655740896873,
+                "ci95": [
+                  0.01894380395274875,
+                  0.03802269260725644
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1348088531187123,
+                "ci95": [
+                  0.096579476861167,
+                  0.1710261569416499
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.031398065814240206,
+                "ci95": [
+                  0.02357035357305121,
+                  0.03943053482183422
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.13279678068410464,
+                "ci95": [
+                  0.09456740442655935,
+                  0.16901408450704225
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.03029872785097676,
+                "ci95": [
+                  0.022436635944700446,
+                  0.038189013110923584
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_3": {
+        "n_patients": 162,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.2839506172839506,
+              "auc": 0.926386013342535
+            },
+            "MaxPair": {
+              "rank1": 0.2839506172839506,
+              "auc": 0.926386013342535
+            },
+            "LogSumExp": {
+              "rank1": 0.2839506172839506,
+              "auc": 0.926386013342535
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2839506172839506,
+              "auc": 0.926386013342535
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.41358024691358025,
+              "auc": 0.9539145771029829
+            },
+            "MaxPair": {
+              "rank1": 0.3765432098765432,
+              "auc": 0.953109424123917
+            },
+            "LogSumExp": {
+              "rank1": 0.4012345679012346,
+              "auc": 0.9537228740127291
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.3950617283950617,
+              "auc": 0.9526109960892569
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.49382716049382713,
+              "auc": 0.9678322214554098
+            },
+            "MaxPair": {
+              "rank1": 0.4382716049382716,
+              "auc": 0.9559466298596733
+            },
+            "LogSumExp": {
+              "rank1": 0.4876543209876543,
+              "auc": 0.9663369373514301
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.49382716049382713,
+              "auc": 0.9662602561153286
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.20987654320987653,
+                "ci95": [
+                  0.12962962962962962,
+                  0.2962962962962963
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.041446208112874805,
+                "ci95": [
+                  0.026723410781381796,
+                  0.0584704010428648
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.154320987654321,
+                "ci95": [
+                  0.08024691358024691,
+                  0.22839506172839505
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.02956061651713826,
+                "ci95": [
+                  0.013917644352426964,
+                  0.047312322674641506
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.001
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.20370370370370372,
+                "ci95": [
+                  0.12345679012345678,
+                  0.2777777777777778
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.039950924008895106,
+                "ci95": [
+                  0.025457211870255344,
+                  0.056705774097078436
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.20987654320987653,
+                "ci95": [
+                  0.12962962962962962,
+                  0.2839506172839506
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.03987424277279361,
+                "ci95": [
+                  0.025380530634153825,
+                  0.05659171075837741
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "aligner_selected_on_cal": "infonce_mlp"
+    },
+    "rad_dino_to_xrayclip": {
+      "orig_all_k1_3": {
+        "n_patients": 827,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.10519951632406288,
+              "auc": 0.8402844670342057
+            },
+            "MaxPair": {
+              "rank1": 0.10519951632406288,
+              "auc": 0.8402844670342057
+            },
+            "LogSumExp": {
+              "rank1": 0.10519951632406288,
+              "auc": 0.8402844670342057
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.10519951632406288,
+              "auc": 0.8402844670342057
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.2007255139056832,
+              "auc": 0.9001759620086021
+            },
+            "MaxPair": {
+              "rank1": 0.17654171704957677,
+              "auc": 0.8882070320391391
+            },
+            "LogSumExp": {
+              "rank1": 0.17654171704957677,
+              "auc": 0.9004380019382172
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.17412333736396615,
+              "auc": 0.9000105401535935
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.2660217654171705,
+              "auc": 0.9253698569174149
+            },
+            "MaxPair": {
+              "rank1": 0.22370012091898428,
+              "auc": 0.9104526117622259
+            },
+            "LogSumExp": {
+              "rank1": 0.25272067714631197,
+              "auc": 0.9258324525473501
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.24667472793228537,
+              "auc": 0.9253683930071936
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1608222490931076,
+                "ci95": [
+                  0.1329806529625151,
+                  0.18984280532043532
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08508538988320924,
+                "ci95": [
+                  0.0723775512295382,
+                  0.09808432708438855
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1185006045949214,
+                "ci95": [
+                  0.08827085852478839,
+                  0.1475211608222491
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.07016814472802024,
+                "ci95": [
+                  0.056697828435577705,
+                  0.08394665071980467
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1475211608222491,
+                "ci95": [
+                  0.11729141475211609,
+                  0.17654171704957677
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08554798551314446,
+                "ci95": [
+                  0.0728913837172194,
+                  0.09840832701412086
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1414752116082225,
+                "ci95": [
+                  0.11124546553808948,
+                  0.17049576783555018
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08508392597298797,
+                "ci95": [
+                  0.07242886128279524,
+                  0.09790368056307842
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "orig_ge8_k1_4": {
+        "n_patients": 627,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.12121212121212122,
+              "auc": 0.8333129512715859
+            },
+            "MaxPair": {
+              "rank1": 0.12121212121212122,
+              "auc": 0.8333129512715859
+            },
+            "LogSumExp": {
+              "rank1": 0.12121212121212122,
+              "auc": 0.8333129512715859
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.12121212121212122,
+              "auc": 0.8333129512715859
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.18660287081339713,
+              "auc": 0.8872082180472967
+            },
+            "MaxPair": {
+              "rank1": 0.18660287081339713,
+              "auc": 0.8755292966660043
+            },
+            "LogSumExp": {
+              "rank1": 0.1722488038277512,
+              "auc": 0.8873203193869076
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1674641148325359,
+              "auc": 0.8869891108835113
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.2535885167464115,
+              "auc": 0.9132717795068559
+            },
+            "MaxPair": {
+              "rank1": 0.23444976076555024,
+              "auc": 0.8978552975526239
+            },
+            "LogSumExp": {
+              "rank1": 0.24880382775119617,
+              "auc": 0.9136743252263684
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.24561403508771928,
+              "auc": 0.9131673214404002
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.29505582137161085,
+              "auc": 0.9355162521464859
+            },
+            "MaxPair": {
+              "rank1": 0.2727272727272727,
+              "auc": 0.9206653724057458
+            },
+            "LogSumExp": {
+              "rank1": 0.2934609250398724,
+              "auc": 0.93614300054522
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2807017543859649,
+              "auc": 0.9357226205216789
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.17384370015948963,
+                "ci95": [
+                  0.13871610845295057,
+                  0.21212121212121213
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.10220330087490004,
+                "ci95": [
+                  0.08712223122429948,
+                  0.118195130215897
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1515151515151515,
+                "ci95": [
+                  0.11483253588516747,
+                  0.189792663476874
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08735242113415986,
+                "ci95": [
+                  0.07102002028015145,
+                  0.10507742635706314
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1722488038277512,
+                "ci95": [
+                  0.1371610845295056,
+                  0.21052631578947367
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.10283004927363415,
+                "ci95": [
+                  0.0873863700057579,
+                  0.1190574188157003
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.15948963317384368,
+                "ci95": [
+                  0.12440191387559808,
+                  0.196212121212121
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.10240966925009298,
+                "ci95": [
+                  0.08706866461826948,
+                  0.11839582983016644
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_3": {
+        "n_patients": 646,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.10526315789473684,
+              "auc": 0.8259965920272637
+            },
+            "MaxPair": {
+              "rank1": 0.10526315789473684,
+              "auc": 0.8259965920272637
+            },
+            "LogSumExp": {
+              "rank1": 0.10526315789473684,
+              "auc": 0.8259965920272637
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.10526315789473684,
+              "auc": 0.8259965920272637
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.1873065015479876,
+              "auc": 0.8827129382964936
+            },
+            "MaxPair": {
+              "rank1": 0.15944272445820434,
+              "auc": 0.8716946264429886
+            },
+            "LogSumExp": {
+              "rank1": 0.18111455108359134,
+              "auc": 0.8831689346485228
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.17956656346749225,
+              "auc": 0.8827129382964936
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.23684210526315788,
+              "auc": 0.9124823001415988
+            },
+            "MaxPair": {
+              "rank1": 0.22291021671826625,
+              "auc": 0.8931144550843595
+            },
+            "LogSumExp": {
+              "rank1": 0.22291021671826625,
+              "auc": 0.9131446948424413
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.21517027863777088,
+              "auc": 0.9126190990472076
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.13157894736842105,
+                "ci95": [
+                  0.09752321981424149,
+                  0.16253869969040247
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08648570811433509,
+                "ci95": [
+                  0.07113207094343249,
+                  0.1022753617971056
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.11764705882352941,
+                "ci95": [
+                  0.08513931888544891,
+                  0.15015479876160992
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06711786305709577,
+                "ci95": [
+                  0.05035927712578299,
+                  0.0844706242350061
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.11764705882352941,
+                "ci95": [
+                  0.08513931888544891,
+                  0.15015479876160992
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.0871481028151776,
+                "ci95": [
+                  0.07178342573259414,
+                  0.1028880168958648
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.10990712074303405,
+                "ci95": [
+                  0.07739938080495357,
+                  0.14241486068111456
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.0866225070199439,
+                "ci95": [
+                  0.07139648882808938,
+                  0.10203440372477018
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p99_k1_4": {
+        "n_patients": 392,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.11224489795918367,
+              "auc": 0.8137689858552117
+            },
+            "MaxPair": {
+              "rank1": 0.11224489795918367,
+              "auc": 0.8137689858552117
+            },
+            "LogSumExp": {
+              "rank1": 0.11224489795918367,
+              "auc": 0.8137689858552117
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.11224489795918367,
+              "auc": 0.8137689858552117
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.16326530612244897,
+              "auc": 0.8608356386032674
+            },
+            "MaxPair": {
+              "rank1": 0.16071428571428573,
+              "auc": 0.8490591888929483
+            },
+            "LogSumExp": {
+              "rank1": 0.16071428571428573,
+              "auc": 0.8607116759747376
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.15816326530612246,
+              "auc": 0.8604115559267186
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.19387755102040816,
+              "auc": 0.8894971031891018
+            },
+            "MaxPair": {
+              "rank1": 0.20408163265306123,
+              "auc": 0.8687822955269064
+            },
+            "LogSumExp": {
+              "rank1": 0.19387755102040816,
+              "auc": 0.8900060024009604
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.19642857142857142,
+              "auc": 0.8896406388642414
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.2423469387755102,
+              "auc": 0.9135915235659481
+            },
+            "MaxPair": {
+              "rank1": 0.21683673469387754,
+              "auc": 0.8936922595125006
+            },
+            "LogSumExp": {
+              "rank1": 0.25,
+              "auc": 0.9148376742001147
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.24744897959183673,
+              "auc": 0.9145440785009655
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.13010204081632654,
+                "ci95": [
+                  0.08673469387755102,
+                  0.17346938775510204
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.09982253771073635,
+                "ci95": [
+                  0.0795106085912626,
+                  0.12098116420481236
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.10459183673469387,
+                "ci95": [
+                  0.061224489795918366,
+                  0.14540816326530612
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.0799232736572889,
+                "ci95": [
+                  0.058699403674513324,
+                  0.10235789968161177
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1377551020408163,
+                "ci95": [
+                  0.09693877551020408,
+                  0.17857142857142858
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.10106868834490301,
+                "ci95": [
+                  0.08041667754058145,
+                  0.1223449162273605
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.13520408163265307,
+                "ci95": [
+                  0.09438775510204081,
+                  0.1760204081632653
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.1007750926457538,
+                "ci95": [
+                  0.08041814551907717,
+                  0.12180323216243023
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_3": {
+        "n_patients": 460,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.10652173913043478,
+              "auc": 0.8108458842474188
+            },
+            "MaxPair": {
+              "rank1": 0.10652173913043478,
+              "auc": 0.8108458842474188
+            },
+            "LogSumExp": {
+              "rank1": 0.10652173913043478,
+              "auc": 0.8108458842474188
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.10652173913043478,
+              "auc": 0.8108458842474188
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.17391304347826086,
+              "auc": 0.8671166050961447
+            },
+            "MaxPair": {
+              "rank1": 0.15217391304347827,
+              "auc": 0.8573126835275172
+            },
+            "LogSumExp": {
+              "rank1": 0.15434782608695652,
+              "auc": 0.8675618073316281
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.15217391304347827,
+              "auc": 0.8671923842000567
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.2217391304347826,
+              "auc": 0.8959979160746424
+            },
+            "MaxPair": {
+              "rank1": 0.20869565217391303,
+              "auc": 0.8730984181112058
+            },
+            "LogSumExp": {
+              "rank1": 0.2,
+              "auc": 0.8965141612200435
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.19130434782608696,
+              "auc": 0.8962347257743677
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.11521739130434783,
+                "ci95": [
+                  0.08043478260869565,
+                  0.15217391304347827
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08515203182722364,
+                "ci95": [
+                  0.06672338258975087,
+                  0.10389800606232832
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.10217391304347825,
+                "ci95": [
+                  0.06739130434782609,
+                  0.13695652173913042
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06225253386378704,
+                "ci95": [
+                  0.04265463673392062,
+                  0.08292317893340913
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.09347826086956523,
+                "ci95": [
+                  0.05652173913043478,
+                  0.13043478260869565
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08566827697262469,
+                "ci95": [
+                  0.06778606611726816,
+                  0.10436215307378989
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.08478260869565218,
+                "ci95": [
+                  0.04994565217391305,
+                  0.11956521739130435
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08538884152694892,
+                "ci95": [
+                  0.06723323387325945,
+                  0.10391292507341096
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "clean_p95_k1_4": {
+        "n_patients": 236,
+        "ks": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.1016949152542373,
+              "auc": 0.8013162639740354
+            },
+            "MaxPair": {
+              "rank1": 0.1016949152542373,
+              "auc": 0.8013162639740354
+            },
+            "LogSumExp": {
+              "rank1": 0.1016949152542373,
+              "auc": 0.8013162639740354
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1016949152542373,
+              "auc": 0.8013162639740354
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.19491525423728814,
+              "auc": 0.8372160115398486
+            },
+            "MaxPair": {
+              "rank1": 0.1906779661016949,
+              "auc": 0.8274612333213127
+            },
+            "LogSumExp": {
+              "rank1": 0.1694915254237288,
+              "auc": 0.8370176703930762
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1694915254237288,
+              "auc": 0.8366570501262172
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.2033898305084746,
+              "auc": 0.8631987017670394
+            },
+            "MaxPair": {
+              "rank1": 0.21610169491525424,
+              "auc": 0.8419401370357013
+            },
+            "LogSumExp": {
+              "rank1": 0.2245762711864407,
+              "auc": 0.8629823296069238
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2245762711864407,
+              "auc": 0.8628380815001804
+            }
+          },
+          "4": {
+            "MeanCentroid": {
+              "rank1": 0.23728813559322035,
+              "auc": 0.8870537324197622
+            },
+            "MaxPair": {
+              "rank1": 0.24152542372881355,
+              "auc": 0.864767399927876
+            },
+            "LogSumExp": {
+              "rank1": 0.2627118644067797,
+              "auc": 0.888496213487198
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.2584745762711864,
+              "auc": 0.8883159033537684
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.13559322033898305,
+                "ci95": [
+                  0.0847457627118644,
+                  0.19491525423728814
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08573746844572672,
+                "ci95": [
+                  0.059136765236206264,
+                  0.11403308690948429
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.13983050847457626,
+                "ci95": [
+                  0.08898305084745763,
+                  0.19915254237288135
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.06345113595384055,
+                "ci95": [
+                  0.03263342949873782,
+                  0.0946524522178146
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.1610169491525424,
+                "ci95": [
+                  0.1059322033898305,
+                  0.22033898305084745
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08717994951316255,
+                "ci95": [
+                  0.06025829426613774,
+                  0.11595789758384419
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.15677966101694912,
+                "ci95": [
+                  0.10582627118644068,
+                  0.21610169491525424
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.08699963937973298,
+                "ci95": [
+                  0.06014830508474575,
+                  0.11507347637937243
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_2": {
+        "n_patients": 497,
+        "ks": [
+          1,
+          2
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.16498993963782696,
+              "auc": 0.8506888102810412
+            },
+            "MaxPair": {
+              "rank1": 0.16498993963782696,
+              "auc": 0.8506888102810412
+            },
+            "LogSumExp": {
+              "rank1": 0.16498993963782696,
+              "auc": 0.8506888102810412
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.16498993963782696,
+              "auc": 0.8506888102810412
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.2112676056338028,
+              "auc": 0.8823505549425587
+            },
+            "MaxPair": {
+              "rank1": 0.19919517102615694,
+              "auc": 0.8778071655740897
+            },
+            "LogSumExp": {
+              "rank1": 0.22736418511066397,
+              "auc": 0.8832551762186018
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.22736418511066397,
+              "auc": 0.8829671577854222
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.04627766599597585,
+                "ci95": [
+                  0.018108651911468814,
+                  0.07645875251509054
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.003
+              },
+              "auc_diff": {
+                "point": 0.0316617446615175,
+                "ci95": [
+                  0.02018431151424677,
+                  0.04316260466021938
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.03420523138832998,
+                "ci95": [
+                  0.006036217303822937,
+                  0.06438631790744467
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.02
+              },
+              "auc_diff": {
+                "point": 0.027118355293048513,
+                "ci95": [
+                  0.014332872233400403,
+                  0.04003009995456608
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.062374245472837014,
+                "ci95": [
+                  0.03219315895372234,
+                  0.09456740442655935
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.03256636593756068,
+                "ci95": [
+                  0.021019564970467967,
+                  0.044168843707405696
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.062374245472837014,
+                "ci95": [
+                  0.03219315895372234,
+                  0.0925553319919517
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              },
+              "auc_diff": {
+                "point": 0.03227834750438108,
+                "ci95": [
+                  0.02073661728435126,
+                  0.04371876419809176
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.0004997501249375312
+              }
+            }
+          }
+        }
+      },
+      "strict_xview_k1_3": {
+        "n_patients": 162,
+        "ks": [
+          1,
+          2,
+          3
+        ],
+        "curve": {
+          "1": {
+            "MeanCentroid": {
+              "rank1": 0.1728395061728395,
+              "auc": 0.8199141170155664
+            },
+            "MaxPair": {
+              "rank1": 0.1728395061728395,
+              "auc": 0.8199141170155664
+            },
+            "LogSumExp": {
+              "rank1": 0.1728395061728395,
+              "auc": 0.8199141170155664
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.1728395061728395,
+              "auc": 0.8199141170155664
+            }
+          },
+          "2": {
+            "MeanCentroid": {
+              "rank1": 0.2222222222222222,
+              "auc": 0.8429568284640749
+            },
+            "MaxPair": {
+              "rank1": 0.22839506172839505,
+              "auc": 0.8446821562763592
+            },
+            "LogSumExp": {
+              "rank1": 0.21604938271604937,
+              "auc": 0.8439536845333945
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.22839506172839505,
+              "auc": 0.8437619814431409
+            }
+          },
+          "3": {
+            "MeanCentroid": {
+              "rank1": 0.24691358024691357,
+              "auc": 0.865232727551568
+            },
+            "MaxPair": {
+              "rank1": 0.24691358024691357,
+              "auc": 0.8655394524959742
+            },
+            "LogSumExp": {
+              "rank1": 0.24074074074074073,
+              "auc": 0.8652710681696189
+            },
+            "CalibratedLRSum": {
+              "rank1": 0.24074074074074073,
+              "auc": 0.8648493213710604
+            }
+          }
+        },
+        "summary": {
+          "MeanCentroid": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.07407407407407407,
+                "ci95": [
+                  0.018518518518518517,
+                  0.12962962962962962
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.01
+              },
+              "auc_diff": {
+                "point": 0.04531861053600161,
+                "ci95": [
+                  0.019165516448125138,
+                  0.07173817191933134
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              }
+            }
+          },
+          "MaxPair": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.07407407407407407,
+                "ci95": [
+                  0.024691358024691357,
+                  0.12345679012345678
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.007
+              },
+              "auc_diff": {
+                "point": 0.045625335480407814,
+                "ci95": [
+                  0.013303235948163471,
+                  0.07825415995705849
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.005
+              }
+            }
+          },
+          "LogSumExp": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.06790123456790123,
+                "ci95": [
+                  0.018518518518518517,
+                  0.12345679012345678
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.015
+              },
+              "auc_diff": {
+                "point": 0.04535695115405247,
+                "ci95": [
+                  0.0192067326125297,
+                  0.07192699946323133
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              }
+            }
+          },
+          "CalibratedLRSum": {
+            "monotone_non_decreasing": true,
+            "k_diff": {
+              "rank1_diff": {
+                "point": 0.06790123456790123,
+                "ci95": [
+                  0.012345679012345678,
+                  0.12962962962962962
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.022
+              },
+              "auc_diff": {
+                "point": 0.04493520435549403,
+                "ci95": [
+                  0.019015029522275902,
+                  0.07135189019246992
+                ],
+                "ci_excludes_zero": true,
+                "p_boot": 0.002
+              }
+            }
+          }
+        }
+      },
+      "aligner_selected_on_cal": "cca"
+    }
+  }
+}

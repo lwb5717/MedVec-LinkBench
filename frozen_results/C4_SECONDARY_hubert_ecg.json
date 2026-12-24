@@ -1,0 +1,79 @@
+{
+  "cohort": "mimic_ecg",
+  "model": "hubert_ecg",
+  "raw_summary": {
+    "diag_auc": 0.8570939889982112,
+    "diag_loss_pp": 0.0,
+    "recall_at_10": 0.92375,
+    "recall_loss_pp": 0.0,
+    "map_at_10": 0.5560408975974491,
+    "map_loss_pp": 0.0,
+    "p2_all_worst": 0.9461401833333333,
+    "p2_all_infonce": 0.9461401833333333,
+    "p2_dm_worst": 0.9322170666666666,
+    "p2_dm_infonce": 0.9322170666666666,
+    "p2_dm_exact_worst": 0.9322170666666666,
+    "p1_raw_all_worst": null,
+    "p1_raw_dm_worst": null
+  },
+  "BioHash_summary": {
+    "diag_auc": 0.796861378472628,
+    "diag_loss_pp": 6.023,
+    "recall_at_10": 0.925,
+    "recall_loss_pp": -0.125,
+    "map_at_10": 0.5477149144467597,
+    "map_loss_pp": 0.833,
+    "zeroshot_worst": 0.568980075,
+    "xk_all_worst": 0.8685469,
+    "xk_all_infonce": 0.8218895166666668,
+    "xk_dm_worst": 0.83778005,
+    "xk_dm_infonce": 0.8008422833333334,
+    "xk_dm_exact_worst": 0.83778005,
+    "adaptive_minus_zs_pp": 29.957,
+    "p1_raw_all_worst": null,
+    "p1_raw_dm_worst": null
+  },
+  "IoM_summary": {
+    "diag_auc": 0.7910809960372518,
+    "diag_loss_pp": 6.601,
+    "recall_at_10": 0.92575,
+    "recall_loss_pp": -0.2,
+    "map_at_10": 0.5451907533349704,
+    "map_loss_pp": 1.085,
+    "zeroshot_worst": 0.501960025,
+    "xk_all_worst": 0.86944965,
+    "xk_all_infonce": 0.8202813666666667,
+    "xk_dm_worst": 0.84167,
+    "xk_dm_infonce": 0.7961822583333333,
+    "xk_dm_exact_worst": 0.84167,
+    "adaptive_minus_zs_pp": 36.749,
+    "p1_raw_all_worst": null,
+    "p1_raw_dm_worst": null
+  },
+  "H_C4_1_hubert": {
+    "BioHash_diffkey": {
+      "a": 0.8685469,
+      "b": 0.568980075,
+      "point_diff_pp": 29.957,
+      "ci95_pp": [
+        28.493,
+        31.504
+      ],
+      "ci_lower_gt_0": true,
+      "ci_excludes_zero": true,
+      "p_two_sided": 0.0004997501249375312
+    },
+    "IoM_URP_diffkey": {
+      "a": 0.86944965,
+      "b": 0.501960025,
+      "point_diff_pp": 36.749,
+      "ci95_pp": [
+        34.965,
+        38.002
+      ],
+      "ci_lower_gt_0": true,
+      "ci_excludes_zero": true,
+      "p_two_sided": 0.0004997501249375312
+    }
+  }
+}

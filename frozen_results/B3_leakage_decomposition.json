@@ -1,0 +1,591 @@
+{
+  "nih": {
+    "L1_meta_only_agesex": {
+      "auc_1to5_deconf": 0.7989609417568735,
+      "auc_1to5_ci95": [
+        0.7849504803992833,
+        0.8121589984678127
+      ],
+      "auc_unmatched_all": 0.9865691371853013,
+      "rank1_tiebroken": 0.08134642356241234,
+      "gallery_N": 1426,
+      "note": "Deconfounded 1:5 pairs are matched on sex & age+/-3 so Meta-Only~0.50 by construction; unmatched AUC reflects raw demographic linkability."
+    },
+    "L2_oracle_y_true": {
+      "auc_1to5": 0.5442620911188526,
+      "auc_1to5_ci95": [
+        0.5299269024768284,
+        0.5589733984506887
+      ],
+      "rank1": 0.0035063113604488078,
+      "gallery_N": 1426
+    },
+    "L3a_trivial_raw": {
+      "model_A": "trivial_imageonly",
+      "model_B": "trivial_imageonly",
+      "attacker": "cca",
+      "auc_1to5": 0.7306896171875154,
+      "auc_1to5_ci95": [
+        0.7158681680879211,
+        0.7447641676741344
+      ],
+      "auc_dm_neg": 0.7689041818049488,
+      "auc_dm_neg_ci95": [
+        0.755575408807382,
+        0.7815562834279824
+      ],
+      "rank1": 0.03927068723702665,
+      "gallery_N": 1426
+    },
+    "L4_same_model_fm": {
+      "model_A": "rad_dino",
+      "model_B": "rad_dino",
+      "attacker": "cca",
+      "auc_1to5": 0.9598387195127949,
+      "auc_1to5_ci95": [
+        0.9540981293705185,
+        0.9653899713270004
+      ],
+      "auc_dm_neg": 0.9746270917384813,
+      "auc_dm_neg_ci95": [
+        0.9702677705564265,
+        0.9786631413402469
+      ],
+      "rank1": 0.6136044880785414,
+      "gallery_N": 1426
+    },
+    "L5a_cross_model_prespec1": {
+      "model_A": "rad_dino_maira2",
+      "model_B": "rad_dino",
+      "attacker": "cca",
+      "auc_1to5": 0.933664916625522,
+      "auc_1to5_ci95": [
+        0.9260521364117645,
+        0.9408635864210143
+      ],
+      "auc_dm_neg": 0.9497511650002262,
+      "auc_dm_neg_ci95": [
+        0.9437051777350705,
+        0.9557294455405424
+      ],
+      "rank1": 0.3695652173913043,
+      "gallery_N": 1426
+    },
+    "L5b_cross_model_prespec2": {
+      "model_A": "rad_dino",
+      "model_B": "xrayclip",
+      "attacker": "cca",
+      "auc_1to5": 0.8962050203690626,
+      "auc_1to5_ci95": [
+        0.886634639214355,
+        0.9055138296492113
+      ],
+      "auc_dm_neg": 0.9044007404070665,
+      "auc_dm_neg_ci95": [
+        0.8953779783975813,
+        0.9130067480511203
+      ],
+      "rank1": 0.20336605890603085,
+      "gallery_N": 1426
+    },
+    "L6_dm_neg_prespec1": {
+      "model_A": "rad_dino_maira2",
+      "model_B": "rad_dino",
+      "auc_dm_neg": 0.9497511650002262,
+      "auc_dm_neg_ci95": [
+        0.9437051777350705,
+        0.9557294455405424
+      ],
+      "n_pos_dm": 1426,
+      "n_neg_dm": 7130
+    },
+    "delta_prespec1_minus_trivial_paired_boot": {
+      "fm_pair": "rad_dino_maira2->rad_dino",
+      "trivial_ref": "trivial_imageonly",
+      "delta_auc": 0.20297529943800663,
+      "ci95": [
+        0.18875747253778197,
+        0.2178709639609983
+      ],
+      "p_two_sided": 0.0004997501249375312
+    }
+  },
+  "chexpert": {
+    "L1_meta_only_agesex": {
+      "auc_1to5_deconf": 0.8092920408163266,
+      "auc_1to5_ci95": [
+        0.7889888927147093,
+        0.8271215650794392
+      ],
+      "auc_unmatched_all": 0.9881083034071997,
+      "rank1_tiebroken": 0.16,
+      "gallery_N": 700,
+      "note": "Deconfounded 1:5 pairs are matched on sex & age+/-3 so Meta-Only~0.50 by construction; unmatched AUC reflects raw demographic linkability."
+    },
+    "L2_oracle_y_true": {
+      "auc_1to5": 0.7819559183673469,
+      "auc_1to5_ci95": [
+        0.7601033202180235,
+        0.8024850204415689
+      ],
+      "rank1": 0.07857142857142857,
+      "gallery_N": 700
+    },
+    "L3a_trivial_raw": {
+      "model_A": "trivial_imageonly",
+      "model_B": "trivial_imageonly",
+      "attacker": "cca",
+      "auc_1to5": 0.7039987755102041,
+      "auc_1to5_ci95": [
+        0.6824669630981409,
+        0.7241164065792649
+      ],
+      "auc_dm_neg": 0.701758775510204,
+      "auc_dm_neg_ci95": [
+        0.6797989285714285,
+        0.7227104693877551
+      ],
+      "rank1": 0.03857142857142857,
+      "gallery_N": 700
+    },
+    "L4_same_model_fm": {
+      "model_A": "rad_dino",
+      "model_B": "rad_dino",
+      "attacker": "cca",
+      "auc_1to5": 0.8731224489795918,
+      "auc_1to5_ci95": [
+        0.8593157735500263,
+        0.8865553306935438
+      ],
+      "auc_dm_neg": 0.8777089795918367,
+      "auc_dm_neg_ci95": [
+        0.8636111020408163,
+        0.8912575510204082
+      ],
+      "rank1": 0.16285714285714287,
+      "gallery_N": 700
+    },
+    "L5a_cross_model_prespec1": {
+      "model_A": "rad_dino_maira2",
+      "model_B": "rad_dino",
+      "attacker": "cca",
+      "auc_1to5": 0.8093567346938776,
+      "auc_1to5_ci95": [
+        0.7920917431610196,
+        0.8256259647346645
+      ],
+      "auc_dm_neg": 0.8135722448979592,
+      "auc_dm_neg_ci95": [
+        0.7969464897959183,
+        0.8289893469387755
+      ],
+      "rank1": 0.09,
+      "gallery_N": 700
+    },
+    "L5b_cross_model_prespec2": {
+      "model_A": "rad_dino",
+      "model_B": "xrayclip",
+      "attacker": "cca",
+      "auc_1to5": 0.9080163265306123,
+      "auc_1to5_ci95": [
+        0.8952103527493606,
+        0.9202793087094814
+      ],
+      "auc_dm_neg": 0.9094167346938775,
+      "auc_dm_neg_ci95": [
+        0.8964715510204082,
+        0.9216968571428572
+      ],
+      "rank1": 0.3357142857142857,
+      "gallery_N": 700
+    },
+    "L6_dm_neg_prespec1": {
+      "model_A": "rad_dino_maira2",
+      "model_B": "rad_dino",
+      "auc_dm_neg": 0.8135722448979592,
+      "auc_dm_neg_ci95": [
+        0.7969464897959183,
+        0.8289893469387755
+      ],
+      "n_pos_dm": 700,
+      "n_neg_dm": 3500
+    },
+    "delta_prespec1_minus_trivial_paired_boot": {
+      "fm_pair": "rad_dino_maira2->rad_dino",
+      "trivial_ref": "trivial_imageonly",
+      "delta_auc": 0.10535795918367341,
+      "ci95": [
+        0.0793159442651736,
+        0.12995851286080176
+      ],
+      "p_two_sided": 0.0004997501249375312
+    }
+  },
+  "chexpert_cv": {
+    "L1_meta_only_agesex": {
+      "auc_1to5_deconf": 0.7689448,
+      "auc_1to5_ci95": [
+        0.7439959155266764,
+        0.7930253079644735
+      ],
+      "auc_unmatched_all": 0.9840142605210421,
+      "rank1_tiebroken": 0.202,
+      "gallery_N": 500,
+      "note": "Deconfounded 1:5 pairs are matched on sex & age+/-3 so Meta-Only~0.50 by construction; unmatched AUC reflects raw demographic linkability."
+    },
+    "L2_oracle_y_true": {
+      "auc_1to5": 0.6547756,
+      "auc_1to5_ci95": [
+        0.6295105521758484,
+        0.6789739110350965
+      ],
+      "rank1": 0.01,
+      "gallery_N": 500
+    },
+    "L3a_trivial_raw": {
+      "model_A": "trivial_imageonly",
+      "model_B": "trivial_imageonly",
+      "attacker": "cca",
+      "auc_1to5": 0.7595304,
+      "auc_1to5_ci95": [
+        0.73625363182024,
+        0.7815959117416758
+      ],
+      "auc_dm_neg": 0.7849776,
+      "auc_dm_neg_ci95": [
+        0.76191578,
+        0.80643352
+      ],
+      "rank1": 0.092,
+      "gallery_N": 500
+    },
+    "L4_same_model_fm": {
+      "model_A": "rad_dino",
+      "model_B": "rad_dino",
+      "attacker": "cca",
+      "auc_1to5": 0.9344532,
+      "auc_1to5_ci95": [
+        0.9224322685061422,
+        0.945368767398914
+      ],
+      "auc_dm_neg": 0.9535872,
+      "auc_dm_neg_ci95": [
+        0.94241686,
+        0.96334568
+      ],
+      "rank1": 0.55,
+      "gallery_N": 500
+    },
+    "L5a_cross_model_prespec1": {
+      "model_A": "rad_dino_maira2",
+      "model_B": "rad_dino",
+      "attacker": "cca",
+      "auc_1to5": 0.8828344,
+      "auc_1to5_ci95": [
+        0.865357684773014,
+        0.8986096858638744
+      ],
+      "auc_dm_neg": 0.9030168,
+      "auc_dm_neg_ci95": [
+        0.88565592,
+        0.91835724
+      ],
+      "rank1": 0.278,
+      "gallery_N": 500
+    },
+    "L5b_cross_model_prespec2": {
+      "model_A": "rad_dino",
+      "model_B": "xrayclip",
+      "attacker": "cca",
+      "auc_1to5": 0.8797932,
+      "auc_1to5_ci95": [
+        0.8636491774165334,
+        0.8949449488045818
+      ],
+      "auc_dm_neg": 0.888096,
+      "auc_dm_neg_ci95": [
+        0.87070828,
+        0.90423288
+      ],
+      "rank1": 0.262,
+      "gallery_N": 500
+    },
+    "L6_dm_neg_prespec1": {
+      "model_A": "rad_dino_maira2",
+      "model_B": "rad_dino",
+      "auc_dm_neg": 0.9030168,
+      "auc_dm_neg_ci95": [
+        0.88565592,
+        0.91835724
+      ],
+      "n_pos_dm": 500,
+      "n_neg_dm": 2500
+    },
+    "delta_prespec1_minus_trivial_paired_boot": {
+      "fm_pair": "rad_dino_maira2->rad_dino",
+      "trivial_ref": "trivial_imageonly",
+      "delta_auc": 0.12330400000000008,
+      "ci95": [
+        0.09888758219153514,
+        0.1481446198259146
+      ],
+      "p_two_sided": 0.0004997501249375312
+    }
+  },
+  "odir_cropnorm": {
+    "L1_meta_only_agesex": {
+      "auc_1to5_deconf": 0.909375,
+      "auc_1to5_ci95": [
+        0.9007010383645381,
+        0.9170844196393464
+      ],
+      "auc_unmatched_all": 0.9862080551461025,
+      "rank1_tiebroken": 0.10526315789473684,
+      "gallery_N": 608,
+      "note": "Deconfounded 1:5 pairs are matched on sex & age+/-3 so Meta-Only~0.50 by construction; unmatched AUC reflects raw demographic linkability."
+    },
+    "L2_oracle_y_true": {
+      "auc_1to5": 0.6803137443732687,
+      "auc_1to5_ci95": [
+        0.6571108226779615,
+        0.7032207879002533
+      ],
+      "rank1": 0.009868421052631578,
+      "gallery_N": 608
+    },
+    "L3a_trivial_raw": {
+      "model_A": "trivial_imageonly",
+      "model_B": "trivial_imageonly",
+      "attacker": "cca",
+      "auc_1to5": 0.8747700614612188,
+      "auc_1to5_ci95": [
+        0.8583501243555841,
+        0.890935843270352
+      ],
+      "auc_dm_neg": 0.8772528566481994,
+      "auc_dm_neg_ci95": [
+        0.860017123658241,
+        0.8933210158414128
+      ],
+      "rank1": 0.23848684210526316,
+      "gallery_N": 608
+    },
+    "L3b_trivial_deartifacted": {
+      "model_A": "trivial_imageonly_hp",
+      "model_B": "trivial_imageonly_hp",
+      "attacker": "cca",
+      "auc_1to5": 0.813170879501385,
+      "auc_1to5_ci95": [
+        0.7944810461153808,
+        0.8331546388671212
+      ],
+      "auc_dm_neg": 0.8115878202908587,
+      "auc_dm_neg_ci95": [
+        0.7925128224549862,
+        0.8305492149627769
+      ],
+      "rank1": 0.0756578947368421,
+      "gallery_N": 608
+    },
+    "L4_same_model_fm": {
+      "model_A": "retfound",
+      "model_B": "retfound",
+      "attacker": "cca",
+      "auc_1to5": 0.9378224549861496,
+      "auc_1to5_ci95": [
+        0.9258429494243517,
+        0.9492185366193285
+      ],
+      "auc_dm_neg": 0.9422643265235457,
+      "auc_dm_neg_ci95": [
+        0.9297935151921745,
+        0.9538821605566136
+      ],
+      "rank1": 0.43585526315789475,
+      "gallery_N": 608
+    },
+    "L5a_cross_model_prespec1": {
+      "model_A": "retfound",
+      "model_B": "dinov2",
+      "attacker": "cca",
+      "auc_1to5": 0.8874967538088643,
+      "auc_1to5_ci95": [
+        0.873721515382083,
+        0.9006216815406239
+      ],
+      "auc_dm_neg": 0.8684784020083103,
+      "auc_dm_neg_ci95": [
+        0.8515401553843491,
+        0.8852782256319252
+      ],
+      "rank1": 0.12171052631578948,
+      "gallery_N": 608
+    },
+    "L5b_cross_model_prespec2": {
+      "model_A": "retfound",
+      "model_B": "biomedclip",
+      "attacker": "cca",
+      "auc_1to5": 0.8855993550900277,
+      "auc_1to5_ci95": [
+        0.871949348151717,
+        0.8994868038622602
+      ],
+      "auc_dm_neg": 0.8731621147853186,
+      "auc_dm_neg_ci95": [
+        0.855720924948061,
+        0.8895250957626385
+      ],
+      "rank1": 0.1118421052631579,
+      "gallery_N": 608
+    },
+    "L6_dm_neg_prespec1": {
+      "model_A": "retfound",
+      "model_B": "dinov2",
+      "auc_dm_neg": 0.8684784020083103,
+      "auc_dm_neg_ci95": [
+        0.8515401553843491,
+        0.8852782256319252
+      ],
+      "n_pos_dm": 608,
+      "n_neg_dm": 3040
+    },
+    "delta_prespec1_minus_trivial_paired_boot": {
+      "fm_pair": "retfound->dinov2",
+      "trivial_ref": "trivial_imageonly_hp",
+      "delta_auc": 0.07432587430747917,
+      "ci95": [
+        0.05256000723126609,
+        0.09493254530694245
+      ],
+      "p_two_sided": 0.0004997501249375312
+    }
+  },
+  "ptbxl": {
+    "L1_meta_only_agesex": {
+      "auc_1to5_deconf": 0.8325183621212462,
+      "auc_1to5_ci95": [
+        0.8128438696716364,
+        0.8503901835490324
+      ],
+      "auc_unmatched_all": 0.986915333024139,
+      "rank1_tiebroken": 0.22274881516587677,
+      "gallery_N": 422,
+      "note": "Deconfounded 1:5 pairs are matched on sex & age+/-3 so Meta-Only~0.50 by construction; unmatched AUC reflects raw demographic linkability."
+    },
+    "L2_oracle_y_true": {
+      "auc_1to5": 0.7309842546214146,
+      "auc_1to5_ci95": [
+        0.7057183496801614,
+        0.7548980884659606
+      ],
+      "rank1": 0.0071090047393364926,
+      "gallery_N": 422
+    },
+    "L3a_trivial_raw": {
+      "model_A": "trivial_signal",
+      "model_B": "trivial_signal",
+      "attacker": "cca",
+      "auc_1to5": 0.8786757934457896,
+      "auc_1to5_ci95": [
+        0.860131289699954,
+        0.8970756645376864
+      ],
+      "auc_dm_neg": 0.8851205049302576,
+      "auc_dm_neg_ci95": [
+        0.8667447103614024,
+        0.9026397935805575
+      ],
+      "rank1": 0.3886255924170616,
+      "gallery_N": 422
+    },
+    "L3b_trivial_deartifacted": {
+      "model_A": "trivial_signal_norm",
+      "model_B": "trivial_signal_norm",
+      "attacker": "cca",
+      "auc_1to5": 0.9435322656723794,
+      "auc_1to5_ci95": [
+        0.9329428518201106,
+        0.9539223813453267
+      ],
+      "auc_dm_neg": 0.966303542148649,
+      "auc_dm_neg_ci95": [
+        0.9569299319422295,
+        0.9747934401742998
+      ],
+      "rank1": 0.7037914691943128,
+      "gallery_N": 422
+    },
+    "L4_same_model_fm": {
+      "model_A": "hubert_ecg",
+      "model_B": "hubert_ecg",
+      "attacker": "cca",
+      "auc_1to5": 0.9209491026706498,
+      "auc_1to5_ci95": [
+        0.9061980186449956,
+        0.9345628058112236
+      ],
+      "auc_dm_neg": 0.931476157319018,
+      "auc_dm_neg_ci95": [
+        0.9156126603176029,
+        0.9447638473978572
+      ],
+      "rank1": 0.5071090047393365,
+      "gallery_N": 422
+    },
+    "L5a_cross_model_prespec1": {
+      "model_A": "hubert_ecg",
+      "model_B": "ecg_resnet1d",
+      "attacker": "cca",
+      "auc_1to5": 0.8114883987331821,
+      "auc_1to5_ci95": [
+        0.790753085522736,
+        0.8319715870588326
+      ],
+      "auc_dm_neg": 0.7883807641337796,
+      "auc_dm_neg_ci95": [
+        0.7650700792884257,
+        0.808580641719638
+      ],
+      "rank1": 0.08293838862559241,
+      "gallery_N": 422
+    },
+    "L5b_cross_model_prespec2": {
+      "model_A": "ecg_transformer1d",
+      "model_B": "ecg_resnet1d",
+      "attacker": "cca",
+      "auc_1to5": 0.8477521843624357,
+      "auc_1to5_ci95": [
+        0.8291746247216009,
+        0.8653603083727343
+      ],
+      "auc_dm_neg": 0.7881056130814672,
+      "auc_dm_neg_ci95": [
+        0.7649854282248827,
+        0.8098651479077289
+      ],
+      "rank1": 0.10900473933649289,
+      "gallery_N": 422
+    },
+    "L6_dm_neg_prespec1": {
+      "model_A": "hubert_ecg",
+      "model_B": "ecg_resnet1d",
+      "auc_dm_neg": 0.7883807641337796,
+      "auc_dm_neg_ci95": [
+        0.7650700792884257,
+        0.808580641719638
+      ],
+      "n_pos_dm": 422,
+      "n_neg_dm": 2110
+    },
+    "delta_prespec1_minus_trivial_paired_boot": {
+      "fm_pair": "hubert_ecg->ecg_resnet1d",
+      "trivial_ref": "trivial_signal_norm",
+      "delta_auc": -0.13204386693919723,
+      "ci95": [
+        -0.15267307037656794,
+        -0.11283385155664634
+      ],
+      "p_two_sided": 0.0004997501249375312
+    }
+  }
+}

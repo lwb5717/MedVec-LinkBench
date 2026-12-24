@@ -1,0 +1,128 @@
+{
+  "run_id": "run_20261208T0205Z_d2_nc_I2r_v1",
+  "osf_doi": "https://doi.org/10.17605/OSF.IO/DUSXQ",
+  "status": "SCREENING_COMPLETE_READY_FOR_FULLTEXT",
+  "round": 2,
+  "completed_utc": "2026-12-08T11:53:16Z",
+  "lock_sha256_verified": {
+    "I2_VAL_SENTINEL_SET_LOCKED.md": "da0b86a6abf08ef394df005cb683f02879fe785621accf0f77d5f889a7a4b51a",
+    "I2_SUPPLEMENTAL_SEARCH_STRINGS_LOCKED.md": "84c0708646a4c79142d6ff9103b5afa523339152310e2649f89df3a544cd6178",
+    "I2_SUPPLEMENTAL_SEARCH_STRINGS_ROUND2_LOCKED.md": "665dee57c61d4e27f359e6858bef202eb785dca860b1e1136c1e2b8895fdc508"
+  },
+  "corpus_counts": {
+    "original_corpus_n": 920,
+    "round1_merged_dedup_n": 1074,
+    "round2_raw_retrieved_n": 6079,
+    "round2_merged_dedup_n": 6005,
+    "round2_net_new_n": 4931,
+    "remaining_missing_abstract_n": 552
+  },
+  "round1_recall": {
+    "dev10": {
+      "hits": 10,
+      "total": 10,
+      "pct": 100.0
+    },
+    "val11_core": {
+      "hits": 7,
+      "total": 11,
+      "pct": 63.64,
+      "missed_ids": [
+        "V4",
+        "V5",
+        "V6",
+        "V11"
+      ]
+    },
+    "binding_gate_pass": false
+  },
+  "round2_recall": {
+    "dev10": {
+      "hits": 10,
+      "total": 10,
+      "pct": 100.0
+    },
+    "val11_core": {
+      "hits": 11,
+      "total": 11,
+      "pct": 100.0,
+      "missed_ids": []
+    },
+    "buffer_b1": {
+      "hits": 1,
+      "total": 1,
+      "pct": 100.0,
+      "counted_in_gate": false
+    },
+    "binding_gate_threshold_pct": 90.0,
+    "binding_gate_pass": true
+  },
+  "screening_executed": true,
+  "coding_executed": false,
+  "queries_modified_after_recall": false,
+  "artifacts": {
+    "search_log_round1": "I2_SEARCH_LOG.json",
+    "search_log_round2": "I2_SEARCH_LOG_ROUND2.json",
+    "merged_candidates_round1": "I2_DEDUP_CANDIDATES.csv",
+    "merged_candidates_round2": "I2_DEDUP_CANDIDATES_ROUND2.csv",
+    "recall_report_round2_json": "I2r_RECALL_REPORT_ROUND2.json",
+    "recall_report_md": "I2r_RECALL_REPORT.md",
+    "deviation_log": "DEVIATION_LOG.md",
+    "script_round2": "code/i2r_step1_round2_search_dedup_recall.py",
+    "screening_session_a": "I2_SCREENING_SESSION_A.csv",
+    "screening_session_b": "I2_SCREENING_SESSION_B.csv",
+    "screening_disagreements": "I2_SCREENING_DISAGREEMENTS.csv",
+    "excluded_audit_sample": "I2_EXCLUDED_AUDIT_SAMPLE.csv",
+    "adjudication": "I2_ADJUDICATION.csv",
+    "exclusion_audit_result": "I2_EXCLUDED_AUDIT_RESULT.csv"
+  },
+  "screening": {
+    "total_records": 6005,
+    "session_a_include": 1536,
+    "session_a_exclude": 4469,
+    "session_b_include": 1649,
+    "session_b_exclude": 4356,
+    "pass_no_abstract": 505,
+    "disagreements": 153,
+    "both_exclude": 4336,
+    "excluded_audit_sample_n": 437,
+    "excluded_audit_sample_seed": 20261209
+  },
+  "screening_completed_utc": "2026-12-08T14:56:32Z",
+  "adjudication": {
+    "adjudication_total": 153,
+    "adjudicated_include": 3,
+    "adjudicated_exclude": 150,
+    "adjudicated_by_reason": {
+      "EX-2": 120,
+      "PASS_TA": 3,
+      "EX-5": 3,
+      "EX-1": 18,
+      "EX-3": 9
+    }
+  },
+  "adjudication_completed_utc": "2026-12-08T15:18:49Z",
+  "exclusion_audit": {
+    "total": 437,
+    "confirmed_exclude": 436,
+    "flagged_possible_miss": 1,
+    "by_reason_code": {
+      "EX-2": 1
+    },
+    "pi_review": {
+      "R2_3235": "CONFIRMED_MISS_INCLUDE"
+    },
+    "confirmed_miss_include": 1,
+    "final_excluded_n": 4335
+  },
+  "exclusion_audit_completed_utc": "2026-12-08T15:51:45Z",
+  "final_include_candidates": {
+    "total": 1520,
+    "both_include": 1516,
+    "both_include_with_abstract": 1011,
+    "pass_no_abstract": 505,
+    "adjudicated_include": 3,
+    "audit_recovered_include": 1
+  },
+  "pi_review_completed_utc": "2026-12-08T16:10:00Z"
+}

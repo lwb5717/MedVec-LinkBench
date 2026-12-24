@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{\textbf{Complete pre-registered confirmatory hypothesis outcomes (\osfone).} Every pre-registered primary and secondary hypothesis from the locked protocol is reported verbatim without threshold relaxation. Statistical test significance ($p_{\text{Holm}}$ within pre-registered family, patient-cluster paired bootstrap $B=2{,}000$) is separated from pre-registered engineering gate pass/fail outcomes. For H-C3-2, 3-seed mean InfoNCE AUCs ($0.9363$ vs $0.8090$, difference $+12.73$~pp) and 3-seed score-averaged ensemble AUCs used for the paired non-inferiority bootstrap ($0.9530$ vs $0.8444$, $\Delta_{\text{NI}}=+10.86$~pp) are both reported.}
+\label{tab:confirmatory}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}p{1.05cm}p{2.35cm}p{3.45cm}p{4.35cm}p{2.45cm}p{1.85cm}@{}}
+\toprule
+\textbf{Hyp.} & \textbf{Cohort ($N_{\text{TEST}}$)} & \textbf{Pre-Registered Endpoint / $H_0$} & \textbf{Observed Estimate (95\% CI)} & \textbf{Stat. Test} & \textbf{Gate} \\
+\midrule
+H-C3-1 & NIH Sealed (1,236, same-view) & InfoNCE $\Delta \ge +5.0$ pp vs Trivial (joint: both primary pairs) & MAIRA-2$\to$RAD: $+5.20$ pp (ens.\ $+4.28$); RAD$\to$XrayCLIP: $+0.97$ pp (Triv $=0.931$) & $p_{\text{Holm}}=0.001$ ($\Delta>0$, both) & \textbf{FAIL} joint (1/2 pairs) \\
+\addlinespace[2pt]
+H-C3-2 & MIMIC-IV-ECG (2,000, cross-cart) & Non-inferiority $\Delta_{\text{NI}} \ge -2.0$ pp ($H_0$: Triv$-$Deep $<-2.0$ pp) & Score-ens.\ Triv$-$Deep $+10.86$ pp ($[9.94, 11.82]$); 3-seed mean $+12.73$ pp ($0.9363$ vs $0.8090$) & One-sided $p<0.001$ (NI confirmed) & \textbf{PASS} (Replicated) \\
+\addlinespace[2pt]
+H-C3-3 & GRAPE Fundus (144 pts, 631 imgs) & Secondary estimation vs Engelmann Table 1 (post-fix direct replication) & ResNet10t Pat.\ R@1 $0.631$; DINOv2 $0.666$ ($\Delta=+3.51$ pp, $[-2.21, +9.47]$; RETFound $<$ ResNet) & $p=0.235$ (n.s., underpowered) & \textbf{Est.\ only} (See Methods) \\
+\addlinespace[2pt]
+H-C3-4 & CheXpert Sealed & CXR cross-institution zero-shot & Held sealed pending Stanford AIMI reply & --- & \textbf{HELD} \\
+\addlinespace[2pt]
+H-C3-4b & PTB-XL$\to$MIMIC (2,000, cross-cart) & Secondary ECG zero-shot transfer (strict source-site centering) & Trivial CCA $0.9118$; HuBERT$\to$Res1D $0.7020$; Trans1D$\to$Res1D $0.7417$; Same-HuBERT $0.8884$ & Descriptive (Triv $>$ FM) & \textbf{Est.\ only} (Descriptive) \\
+\addlinespace[2pt]
+H-C3-5 & NIH MV \texttt{p99} (156) & Joint: $dR_1>0$ \& $dR_{1,\text{FM}}>dR_{1,\text{Triv}}$ & $73.1\to 91.7\%$ ($+18.6$ pp); Triv $+34.0$ pp & $p_{\text{Holm}}=0.002$ ($dR_1>0$) & \textbf{FAIL} joint \\
+\addlinespace[2pt]
+H-C4-1 & NIH \& MIMIC & Static-key BTP Adaptive$-$ZS $\ge +15$ pp & NIH: $+45.2/+46.8$ pp; MIMIC: $+21.9/+30.1$ pp & $p_{\text{Holm}}=0.002$ (4/4) & \textbf{PASS} (4/4) \\
+\addlinespace[2pt]
+H-C4-2 & NIH \& MIMIC & Lin.\ erasure $\ge\text{raw}-5$ pp; P16 $\ge 5$ pp & Residual $\approx\text{raw}$; P16 $\Delta$Diag $-6.81 / -16.55$ pp & $p_{\text{Holm}}=0.001$ (2/2) & \textbf{PASS} (2/2) \\
+\addlinespace[2pt]
+H-C4-3 & NIH \& MIMIC & Frozen quantized-bottleneck stress test (verbatim locked clauses) & NIH: 0/4 clauses; MIMIC: partial only (adaptive worst $0.707$ / $0.728$) & --- & \textbf{FAIL} (No fix) \\
+\bottomrule
+\end{tabular}
+\end{table}

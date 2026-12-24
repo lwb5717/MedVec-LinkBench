@@ -1,0 +1,576 @@
+{
+  "completed_utc": "2026-12-17T13:36:17Z",
+  "analytic_gaussian_eps_delta1e5_L2sens2": {
+    "0.05": 969.65,
+    "0.1": 284.39,
+    "0.2": 91.82,
+    "0.4": 33.1
+  },
+  "bridge_curves": {
+    "nih_sealed__rad_dino": {
+      "cohort": "nih_sealed",
+      "model": "rad_dino",
+      "n_fit_pos_full": 3707,
+      "n_test_pairs": 7416,
+      "defenses": {
+        "BioHash_diffkey": {
+          "zeroshot_worst_auc_ref": 0.51106,
+          "c4_full_adaptive_worst_ref": 0.96327,
+          "curve": [
+            {
+              "n_bridge_label": "25",
+              "n_bridge": 25,
+              "n_draws": 3,
+              "cca_mean": 0.66306,
+              "cca_std": 0.01789,
+              "infonce_mean": 0.58513,
+              "infonce_std": 0.01264,
+              "worst_mean": 0.66306,
+              "worst_std": 0.01789,
+              "rebound_vs_zs_pp": 15.2
+            },
+            {
+              "n_bridge_label": "50",
+              "n_bridge": 50,
+              "n_draws": 3,
+              "cca_mean": 0.72043,
+              "cca_std": 0.01356,
+              "infonce_mean": 0.61689,
+              "infonce_std": 0.01007,
+              "worst_mean": 0.72043,
+              "worst_std": 0.01356,
+              "rebound_vs_zs_pp": 20.94
+            },
+            {
+              "n_bridge_label": "100",
+              "n_bridge": 100,
+              "n_draws": 3,
+              "cca_mean": 0.73964,
+              "cca_std": 0.01392,
+              "infonce_mean": 0.67387,
+              "infonce_std": 0.01053,
+              "worst_mean": 0.73964,
+              "worst_std": 0.01392,
+              "rebound_vs_zs_pp": 22.86
+            },
+            {
+              "n_bridge_label": "250",
+              "n_bridge": 250,
+              "n_draws": 3,
+              "cca_mean": 0.81631,
+              "cca_std": 0.00554,
+              "infonce_mean": 0.73193,
+              "infonce_std": 0.00341,
+              "worst_mean": 0.81631,
+              "worst_std": 0.00554,
+              "rebound_vs_zs_pp": 30.53
+            },
+            {
+              "n_bridge_label": "500",
+              "n_bridge": 500,
+              "n_draws": 3,
+              "cca_mean": 0.88107,
+              "cca_std": 0.00425,
+              "infonce_mean": 0.7839,
+              "infonce_std": 0.00126,
+              "worst_mean": 0.88107,
+              "worst_std": 0.00425,
+              "rebound_vs_zs_pp": 37.0
+            },
+            {
+              "n_bridge_label": "1000",
+              "n_bridge": 1000,
+              "n_draws": 3,
+              "cca_mean": 0.92144,
+              "cca_std": 0.00246,
+              "infonce_mean": 0.85004,
+              "infonce_std": 0.00305,
+              "worst_mean": 0.92144,
+              "worst_std": 0.00246,
+              "rebound_vs_zs_pp": 41.04
+            },
+            {
+              "n_bridge_label": "full",
+              "n_bridge": 3707,
+              "n_draws": 1,
+              "cca_mean": 0.95637,
+              "cca_std": 0.0,
+              "infonce_mean": 0.92421,
+              "infonce_std": 0.0,
+              "worst_mean": 0.95637,
+              "worst_std": 0.0,
+              "rebound_vs_zs_pp": 44.53
+            }
+          ]
+        },
+        "IoM_URP_diffkey": {
+          "zeroshot_worst_auc_ref": 0.50199,
+          "c4_full_adaptive_worst_ref": 0.96963,
+          "curve": [
+            {
+              "n_bridge_label": "25",
+              "n_bridge": 25,
+              "n_draws": 3,
+              "cca_mean": 0.66462,
+              "cca_std": 0.0062,
+              "infonce_mean": 0.5642,
+              "infonce_std": 0.00923,
+              "worst_mean": 0.66462,
+              "worst_std": 0.0062,
+              "rebound_vs_zs_pp": 16.26
+            },
+            {
+              "n_bridge_label": "50",
+              "n_bridge": 50,
+              "n_draws": 3,
+              "cca_mean": 0.72671,
+              "cca_std": 0.01809,
+              "infonce_mean": 0.5937,
+              "infonce_std": 0.00898,
+              "worst_mean": 0.72671,
+              "worst_std": 0.01809,
+              "rebound_vs_zs_pp": 22.47
+            },
+            {
+              "n_bridge_label": "100",
+              "n_bridge": 100,
+              "n_draws": 3,
+              "cca_mean": 0.77258,
+              "cca_std": 0.01627,
+              "infonce_mean": 0.63107,
+              "infonce_std": 0.0125,
+              "worst_mean": 0.77258,
+              "worst_std": 0.01627,
+              "rebound_vs_zs_pp": 27.06
+            },
+            {
+              "n_bridge_label": "250",
+              "n_bridge": 250,
+              "n_draws": 3,
+              "cca_mean": 0.87058,
+              "cca_std": 0.00211,
+              "infonce_mean": 0.68391,
+              "infonce_std": 0.00665,
+              "worst_mean": 0.87058,
+              "worst_std": 0.00211,
+              "rebound_vs_zs_pp": 36.86
+            },
+            {
+              "n_bridge_label": "500",
+              "n_bridge": 500,
+              "n_draws": 3,
+              "cca_mean": 0.91637,
+              "cca_std": 0.00195,
+              "infonce_mean": 0.73288,
+              "infonce_std": 0.0085,
+              "worst_mean": 0.91637,
+              "worst_std": 0.00195,
+              "rebound_vs_zs_pp": 41.44
+            },
+            {
+              "n_bridge_label": "1000",
+              "n_bridge": 1000,
+              "n_draws": 3,
+              "cca_mean": 0.9442,
+              "cca_std": 0.00297,
+              "infonce_mean": 0.79408,
+              "infonce_std": 0.0048,
+              "worst_mean": 0.9442,
+              "worst_std": 0.00297,
+              "rebound_vs_zs_pp": 44.22
+            },
+            {
+              "n_bridge_label": "full",
+              "n_bridge": 3707,
+              "n_draws": 1,
+              "cca_mean": 0.96963,
+              "cca_std": 0.0,
+              "infonce_mean": 0.91498,
+              "infonce_std": 0.0,
+              "worst_mean": 0.96963,
+              "worst_std": 0.0,
+              "rebound_vs_zs_pp": 46.76
+            }
+          ]
+        }
+      }
+    },
+    "mimic_ecg__ecg_resnet1d": {
+      "cohort": "mimic_ecg",
+      "model": "ecg_resnet1d",
+      "n_fit_pos_full": 6000,
+      "n_test_pairs": 12000,
+      "defenses": {
+        "BioHash_diffkey": {
+          "zeroshot_worst_auc_ref": 0.59895,
+          "c4_full_adaptive_worst_ref": 0.81783,
+          "curve": [
+            {
+              "n_bridge_label": "25",
+              "n_bridge": 25,
+              "n_draws": 3,
+              "cca_mean": 0.71877,
+              "cca_std": 0.00893,
+              "infonce_mean": 0.70249,
+              "infonce_std": 0.01484,
+              "worst_mean": 0.71877,
+              "worst_std": 0.00893,
+              "rebound_vs_zs_pp": 11.98
+            },
+            {
+              "n_bridge_label": "50",
+              "n_bridge": 50,
+              "n_draws": 3,
+              "cca_mean": 0.70589,
+              "cca_std": 0.01312,
+              "infonce_mean": 0.70513,
+              "infonce_std": 0.01462,
+              "worst_mean": 0.70669,
+              "worst_std": 0.01401,
+              "rebound_vs_zs_pp": 10.77
+            },
+            {
+              "n_bridge_label": "100",
+              "n_bridge": 100,
+              "n_draws": 3,
+              "cca_mean": 0.68889,
+              "cca_std": 0.00367,
+              "infonce_mean": 0.6947,
+              "infonce_std": 0.00793,
+              "worst_mean": 0.69527,
+              "worst_std": 0.00712,
+              "rebound_vs_zs_pp": 9.63
+            },
+            {
+              "n_bridge_label": "250",
+              "n_bridge": 250,
+              "n_draws": 3,
+              "cca_mean": 0.73457,
+              "cca_std": 0.00497,
+              "infonce_mean": 0.69012,
+              "infonce_std": 0.00687,
+              "worst_mean": 0.73457,
+              "worst_std": 0.00497,
+              "rebound_vs_zs_pp": 13.56
+            },
+            {
+              "n_bridge_label": "500",
+              "n_bridge": 500,
+              "n_draws": 3,
+              "cca_mean": 0.75133,
+              "cca_std": 0.00191,
+              "infonce_mean": 0.68365,
+              "infonce_std": 0.00362,
+              "worst_mean": 0.75133,
+              "worst_std": 0.00191,
+              "rebound_vs_zs_pp": 15.24
+            },
+            {
+              "n_bridge_label": "1000",
+              "n_bridge": 1000,
+              "n_draws": 3,
+              "cca_mean": 0.76859,
+              "cca_std": 0.00221,
+              "infonce_mean": 0.67701,
+              "infonce_std": 0.00471,
+              "worst_mean": 0.76859,
+              "worst_std": 0.00221,
+              "rebound_vs_zs_pp": 16.96
+            },
+            {
+              "n_bridge_label": "full",
+              "n_bridge": 6000,
+              "n_draws": 1,
+              "cca_mean": 0.78725,
+              "cca_std": 0.0,
+              "infonce_mean": 0.72324,
+              "infonce_std": 0.0,
+              "worst_mean": 0.78725,
+              "worst_std": 0.0,
+              "rebound_vs_zs_pp": 18.83
+            }
+          ]
+        },
+        "IoM_URP_diffkey": {
+          "zeroshot_worst_auc_ref": 0.51012,
+          "c4_full_adaptive_worst_ref": 0.81073,
+          "curve": [
+            {
+              "n_bridge_label": "25",
+              "n_bridge": 25,
+              "n_draws": 3,
+              "cca_mean": 0.71337,
+              "cca_std": 0.01613,
+              "infonce_mean": 0.67263,
+              "infonce_std": 0.00971,
+              "worst_mean": 0.71337,
+              "worst_std": 0.01613,
+              "rebound_vs_zs_pp": 20.32
+            },
+            {
+              "n_bridge_label": "50",
+              "n_bridge": 50,
+              "n_draws": 3,
+              "cca_mean": 0.73049,
+              "cca_std": 0.01707,
+              "infonce_mean": 0.69432,
+              "infonce_std": 0.00594,
+              "worst_mean": 0.73049,
+              "worst_std": 0.01707,
+              "rebound_vs_zs_pp": 22.04
+            },
+            {
+              "n_bridge_label": "100",
+              "n_bridge": 100,
+              "n_draws": 3,
+              "cca_mean": 0.75732,
+              "cca_std": 0.00468,
+              "infonce_mean": 0.69163,
+              "infonce_std": 0.00619,
+              "worst_mean": 0.75732,
+              "worst_std": 0.00468,
+              "rebound_vs_zs_pp": 24.72
+            },
+            {
+              "n_bridge_label": "250",
+              "n_bridge": 250,
+              "n_draws": 3,
+              "cca_mean": 0.78202,
+              "cca_std": 0.00181,
+              "infonce_mean": 0.68249,
+              "infonce_std": 0.00391,
+              "worst_mean": 0.78202,
+              "worst_std": 0.00181,
+              "rebound_vs_zs_pp": 27.19
+            },
+            {
+              "n_bridge_label": "500",
+              "n_bridge": 500,
+              "n_draws": 3,
+              "cca_mean": 0.79544,
+              "cca_std": 0.00265,
+              "infonce_mean": 0.67154,
+              "infonce_std": 0.00845,
+              "worst_mean": 0.79544,
+              "worst_std": 0.00265,
+              "rebound_vs_zs_pp": 28.53
+            },
+            {
+              "n_bridge_label": "1000",
+              "n_bridge": 1000,
+              "n_draws": 3,
+              "cca_mean": 0.80436,
+              "cca_std": 0.00341,
+              "infonce_mean": 0.67286,
+              "infonce_std": 0.00275,
+              "worst_mean": 0.80436,
+              "worst_std": 0.00341,
+              "rebound_vs_zs_pp": 29.42
+            },
+            {
+              "n_bridge_label": "full",
+              "n_bridge": 6000,
+              "n_draws": 1,
+              "cca_mean": 0.81073,
+              "cca_std": 0.0,
+              "infonce_mean": 0.73115,
+              "infonce_std": 0.0,
+              "worst_mean": 0.81073,
+              "worst_std": 0.0,
+              "rebound_vs_zs_pp": 30.06
+            }
+          ]
+        }
+      }
+    },
+    "mimic_ecg__hubert_ecg": {
+      "cohort": "mimic_ecg",
+      "model": "hubert_ecg",
+      "n_fit_pos_full": 6000,
+      "n_test_pairs": 12000,
+      "defenses": {
+        "BioHash_diffkey": {
+          "zeroshot_worst_auc_ref": 0.56898,
+          "c4_full_adaptive_worst_ref": 0.86855,
+          "curve": [
+            {
+              "n_bridge_label": "25",
+              "n_bridge": 25,
+              "n_draws": 3,
+              "cca_mean": 0.71723,
+              "cca_std": 0.01783,
+              "infonce_mean": 0.6991,
+              "infonce_std": 0.01823,
+              "worst_mean": 0.71723,
+              "worst_std": 0.01783,
+              "rebound_vs_zs_pp": 14.83
+            },
+            {
+              "n_bridge_label": "50",
+              "n_bridge": 50,
+              "n_draws": 3,
+              "cca_mean": 0.72133,
+              "cca_std": 0.0091,
+              "infonce_mean": 0.73346,
+              "infonce_std": 0.0141,
+              "worst_mean": 0.73346,
+              "worst_std": 0.0141,
+              "rebound_vs_zs_pp": 16.45
+            },
+            {
+              "n_bridge_label": "100",
+              "n_bridge": 100,
+              "n_draws": 3,
+              "cca_mean": 0.68367,
+              "cca_std": 0.00185,
+              "infonce_mean": 0.72495,
+              "infonce_std": 0.00339,
+              "worst_mean": 0.72495,
+              "worst_std": 0.00339,
+              "rebound_vs_zs_pp": 15.6
+            },
+            {
+              "n_bridge_label": "250",
+              "n_bridge": 250,
+              "n_draws": 3,
+              "cca_mean": 0.72224,
+              "cca_std": 0.00923,
+              "infonce_mean": 0.74476,
+              "infonce_std": 0.00197,
+              "worst_mean": 0.74476,
+              "worst_std": 0.00197,
+              "rebound_vs_zs_pp": 17.58
+            },
+            {
+              "n_bridge_label": "500",
+              "n_bridge": 500,
+              "n_draws": 3,
+              "cca_mean": 0.75042,
+              "cca_std": 0.00118,
+              "infonce_mean": 0.74963,
+              "infonce_std": 0.00226,
+              "worst_mean": 0.75135,
+              "worst_std": 0.00146,
+              "rebound_vs_zs_pp": 18.24
+            },
+            {
+              "n_bridge_label": "1000",
+              "n_bridge": 1000,
+              "n_draws": 3,
+              "cca_mean": 0.78281,
+              "cca_std": 0.00553,
+              "infonce_mean": 0.76415,
+              "infonce_std": 0.00202,
+              "worst_mean": 0.78281,
+              "worst_std": 0.00553,
+              "rebound_vs_zs_pp": 21.38
+            },
+            {
+              "n_bridge_label": "full",
+              "n_bridge": 6000,
+              "n_draws": 1,
+              "cca_mean": 0.8361,
+              "cca_std": 0.0,
+              "infonce_mean": 0.81474,
+              "infonce_std": 0.0,
+              "worst_mean": 0.8361,
+              "worst_std": 0.0,
+              "rebound_vs_zs_pp": 26.71
+            }
+          ]
+        },
+        "IoM_URP_diffkey": {
+          "zeroshot_worst_auc_ref": 0.50196,
+          "c4_full_adaptive_worst_ref": 0.86945,
+          "curve": [
+            {
+              "n_bridge_label": "25",
+              "n_bridge": 25,
+              "n_draws": 3,
+              "cca_mean": 0.72501,
+              "cca_std": 0.01148,
+              "infonce_mean": 0.6832,
+              "infonce_std": 0.01154,
+              "worst_mean": 0.72501,
+              "worst_std": 0.01148,
+              "rebound_vs_zs_pp": 22.31
+            },
+            {
+              "n_bridge_label": "50",
+              "n_bridge": 50,
+              "n_draws": 3,
+              "cca_mean": 0.76073,
+              "cca_std": 0.01089,
+              "infonce_mean": 0.72065,
+              "infonce_std": 0.01256,
+              "worst_mean": 0.76073,
+              "worst_std": 0.01089,
+              "rebound_vs_zs_pp": 25.88
+            },
+            {
+              "n_bridge_label": "100",
+              "n_bridge": 100,
+              "n_draws": 3,
+              "cca_mean": 0.75725,
+              "cca_std": 0.00389,
+              "infonce_mean": 0.7226,
+              "infonce_std": 0.00292,
+              "worst_mean": 0.75725,
+              "worst_std": 0.00389,
+              "rebound_vs_zs_pp": 25.53
+            },
+            {
+              "n_bridge_label": "250",
+              "n_bridge": 250,
+              "n_draws": 3,
+              "cca_mean": 0.80387,
+              "cca_std": 0.00329,
+              "infonce_mean": 0.73146,
+              "infonce_std": 0.00102,
+              "worst_mean": 0.80387,
+              "worst_std": 0.00329,
+              "rebound_vs_zs_pp": 30.19
+            },
+            {
+              "n_bridge_label": "500",
+              "n_bridge": 500,
+              "n_draws": 3,
+              "cca_mean": 0.82549,
+              "cca_std": 0.00276,
+              "infonce_mean": 0.73536,
+              "infonce_std": 0.00346,
+              "worst_mean": 0.82549,
+              "worst_std": 0.00276,
+              "rebound_vs_zs_pp": 32.35
+            },
+            {
+              "n_bridge_label": "1000",
+              "n_bridge": 1000,
+              "n_draws": 3,
+              "cca_mean": 0.84276,
+              "cca_std": 0.0015,
+              "infonce_mean": 0.74373,
+              "infonce_std": 0.00275,
+              "worst_mean": 0.84276,
+              "worst_std": 0.0015,
+              "rebound_vs_zs_pp": 34.08
+            },
+            {
+              "n_bridge_label": "full",
+              "n_bridge": 6000,
+              "n_draws": 1,
+              "cca_mean": 0.86945,
+              "cca_std": 0.0,
+              "infonce_mean": 0.81993,
+              "infonce_std": 0.0,
+              "worst_mean": 0.86945,
+              "worst_std": 0.0,
+              "rebound_vs_zs_pp": 36.75
+            }
+          ]
+        }
+      }
+    }
+  },
+  "runtime_s": 2354.9
+}

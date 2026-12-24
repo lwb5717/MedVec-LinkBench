@@ -1,0 +1,16 @@
+\begin{table}[ht]
+\centering
+\caption{\textbf{Cross-cart MIMIC-IV-ECG temporal-separation audit across $40{,}000$ sealed patients ($10{,}000$ patients/bin; $N_{\text{TEST}}\approx 2{,}000$/bin).} Trivial-ECG-Norm declines by $-2.82$~pp from T1 to T4 while cross-model aligners decline by $-3.93$ to $-4.15$~pp on raw AUC; the primary InfoNCE logit slope $\hat{\beta}=0.4602$ ($95\%$ CI $[0.3182, 0.6205]$) reflects nonlinear logit stretching near $0.95$ rather than smaller raw-AUC decay.}
+\label{tab:supp_temporal_40k}
+\scriptsize
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{Separation Bin} & \textbf{Trivial InfoNCE} & \textbf{HuBERT$\to$Res1D} & \textbf{Trans1D$\to$Res1D} & \textbf{Trivial CCA} & \textbf{HuBERT$\to$Res1D CCA} & \textbf{Trans1D$\to$Res1D CCA} \\
+\midrule
+T1 ($<1$ mo) & 0.9513 & 0.8401 & 0.8336 & 0.9386 & 0.8274 & 0.8475 \\
+T2 ($1$--$12$ mo) & 0.9495 & 0.8279 & 0.8187 & 0.9348 & 0.8245 & 0.8313 \\
+T3 ($1$--$3$ yr) & 0.9462 & 0.8228 & 0.8027 & 0.9325 & 0.8126 & 0.8155 \\
+T4 ($>3$ yr) & 0.9231 & 0.7986 & 0.7943 & 0.9177 & 0.7912 & 0.8194 \\
+\bottomrule
+\end{tabular}
+\end{table}

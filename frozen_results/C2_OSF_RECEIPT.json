@@ -1,0 +1,13 @@
+{
+  "run_id": "run_20261206T1615Z_d2_nc_C1C2_draft_v1",
+  "checklist_item": "C2",
+  "osf_doi": "https://doi.org/10.17605/OSF.IO/C2TSH",
+  "osf_url": "https://osf.io/c2tsh",
+  "osf_id": "C2TSH",
+  "recorded_utc": "2026-12-07T02:04:00Z",
+  "protocol_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1615Z_d2_nc_C1C2_draft_v1/C2_OSF_PREREGISTRATION_FINAL.md",
+  "s0_sealed_manifest_sha256": "57f43fc705ea3aab0a2c668ac32c8e1759ff36375938179ae841c7c482f5f941",
+  "mimic_iv_ecg_zip_sha256": "a2de85148e34984baca84460026ab439535d478233a638d521d4c2934b0d168f",
+  "confirmatory_compute_started_before_registration": false,
+  "chexpert_c1a_status": "SEALED_PENDING_STANFORD_AIMI_WRITTEN_CONFIRMATION"
+}

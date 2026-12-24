@@ -1,0 +1,209 @@
+{
+  "audit_track": "F1_independent_replication",
+  "timestamp_utc": "2026-12-07T05:16:39Z",
+  "runtime_s": 26.32,
+  "n_items": 11,
+  "n_pass": 11,
+  "all_within_0.01_pass": true,
+  "global_max_abs_diff": 0.002471924920677715,
+  "methodological_audit_notes": [
+    "Item 3 (Zero-Shot NIH -> CheXpert-FL): Reference 0.831994 uses unsupervised per-library FIT centering (CheXpert-FL FIT n=4200, explicitly logged in D2_P2_FULL_METRICS.json['zeroshot'] convention), replicating to diff=1e-6. Strictly centering CheXpert-FL by NIH FIT mean instead yields 0.776875 (-5.51 pp). Manuscript Methods must state per-library unsupervised centering explicitly.",
+    "Item 1 (NIH maira2 -> rad_dino): Exact recorded CCA AUC is 0.933665 (replicated to diff=0); prompt's ~0.9415 was approximate (InfoNCE-MLP 3-seed mean is 0.9467).",
+    "Item 7 (NIH Oracle_Y_True): Operates on raw 14-disease binary matrix Y without FIT-center+L2 (replicated to 0.556468 with CAL-selected lam=0.001, or 0.554067 at ref lam=0.01 vs ref 0.553996, diff=7.1e-05); FIT-centering+L2 maps all-zero No-Finding vectors to -mu/||mu|| and drops CCA to 0.542608.",
+    "Item 9 (C1-b BioHash_diffkey): Adaptive CCA replicates to 0.956365 vs ref 0.956366 (diff=1e-6) and ZS CCA to 0.508289 vs ref 0.508289 (diff=0), gap +44.81 pp >= +40 pp. H_C4_1 headline 0.9633 is rbf_kcca (xk_all_worst).",
+    "Item 11 (GRAPE Tier 1): Reference uses dataset mean-centering + L2-normalization before LOO cosine similarity (replicated to diff=0 across all four R@1 and AP metrics)."
+  ],
+  "items": {
+    "item_01_nih_exploratory_maira2_to_raddino_cca": {
+      "replicated_value": 0.933664916625522,
+      "reference_value": 0.9336647199180124,
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/D2_P2_FULL_METRICS.json",
+      "abs_diff": 1.9670750961431338e-07,
+      "max_abs_diff": 1.9670750961431338e-07,
+      "within_0.01_pass": true,
+      "notes": "best_lam=0.001, cal_auc=0.927665. Exact recorded CCA AUC in D2_P2_FULL_METRICS.json is 0.933665 (prompt's ~0.9415 was approximate; InfoNCE-MLP 3-seed mean is 0.9467)."
+    },
+    "item_02_chexpert_exploratory_fl_raddino_to_xrayclip_cca": {
+      "replicated_value": 0.9080161224489796,
+      "reference_value": 0.9080163265306123,
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/D2_P2_FULL_METRICS.json",
+      "abs_diff": 2.0408163270424495e-07,
+      "max_abs_diff": 2.0408163270424495e-07,
+      "within_0.01_pass": true,
+      "notes": "best_lam=0.01, cal_auc=0.905911. Exploratory FL cohort FIT centering (n=4200).",
+      "sensitivity_checks": {
+        "pooled_all_fit_n7200_cca": 0.9076104081632653
+      }
+    },
+    "item_03_zeroshot_nih_to_chexpert_fl_raddino_to_xrayclip_cca": {
+      "replicated_value": 0.831995306122449,
+      "reference_value": 0.8319942857142857,
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1540Z_d2_nc_B_v1/results/B5_zeroshot_controls.json",
+      "abs_diff": 1.0204081632991802e-06,
+      "max_abs_diff": 1.0204081632991802e-06,
+      "within_0.01_pass": true,
+      "notes": "AUDIT FINDING: D2_P2_FULL_METRICS.json['zeroshot'] records convention='each library FIT-mean-centered + L2 by its own FIT stats' (CheXpert-FL FIT n=4200), which replicates ref 0.831994 exactly (0.831995, lam=0.01). By contrast, strictly centering CheXpert-FL by the NIH FIT mean (zero target-site stats) yields 0.776875 (-5.51 pp). Manuscript Methods must explicitly disclose per-library unsupervised centering for 0.8320.",
+      "sensitivity_checks": {
+        "strict_nih_fit_mean_centered_auc": 0.7768753061224489,
+        "delta_own_minus_nih_center_pp": 5.512000000000006
+      }
+    },
+    "item_04_ptbxl_exploratory_crossmodel_cca": {
+      "replicated_value": {
+        "ecg_transformer1d_to_ecg_resnet1d": 0.8477493766986367,
+        "hubert_ecg_to_ecg_resnet1d": 0.8114878372004223
+      },
+      "reference_value": {
+        "ecg_transformer1d_to_ecg_resnet1d": 0.8477516228296759,
+        "hubert_ecg_to_ecg_resnet1d": 0.8114878372004223
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/D2_P2_FULL_METRICS.json ; /2020900074/MAP/EvidenceFP/runs/run_20261206T1535Z_d2_nc_E0_hubertecg_v1/SUMMARY.json",
+      "abs_diff": {
+        "ecg_transformer1d_to_ecg_resnet1d": 2.2461310391630462e-06,
+        "hubert_ecg_to_ecg_resnet1d": 0.0
+      },
+      "max_abs_diff": 2.2461310391630462e-06,
+      "within_0.01_pass": true,
+      "notes": "tr->res lam=0.01, hubert->res lam=0.001."
+    },
+    "item_05_odir_cropnorm_hp_vs_retfound_dinov2_cca": {
+      "replicated_value": {
+        "trivial_highpass_cca": 0.813170879501385,
+        "retfound_to_dinov2_cca": 0.8874967538088644
+      },
+      "reference_value": {
+        "trivial_highpass_cca": 0.813171420533241,
+        "retfound_to_dinov2_cca": 0.8874978358725761
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/audit_closures/fix1_odir_hp.json ; /2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/D2_P2_FULL_METRICS.json",
+      "abs_diff": {
+        "trivial_highpass_cca": 5.410318559828653e-07,
+        "retfound_to_dinov2_cca": 1.082063711743686e-06
+      },
+      "max_abs_diff": 1.082063711743686e-06,
+      "within_0.01_pass": true,
+      "notes": "hp lam=1.0, ret->dino lam=0.01."
+    },
+    "item_06_nih_person_r16_diag_macro_auc_drop": {
+      "replicated_value": {
+        "raw_macro_auc": 0.8228027418208795,
+        "person_r16_macro_auc": 0.734811805876402,
+        "drop_auc": 0.08799093594447749
+      },
+      "reference_value": {
+        "raw_macro_auc": 0.8228027418208795,
+        "person_r16_macro_auc": 0.734811805876402,
+        "drop_auc": 0.08799093594447749
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/defense_p2/nih__rad_dino__raw.json ; /2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/defense_p2/nih__rad_dino__PERSON_R16.json",
+      "abs_diff": {
+        "raw_macro_auc": 0.0,
+        "person_r16_macro_auc": 0.0,
+        "drop_auc": 0.0
+      },
+      "max_abs_diff": 0.0,
+      "within_0.01_pass": true,
+      "notes": "replicated drop=8.799 pp vs reference drop=8.799 pp (|diff|=0.0000 pp)."
+    },
+    "item_07_nih_exploratory_oracle_y_true_cca": {
+      "replicated_value": 0.556468382218428,
+      "reference_value": 0.5539964572977503,
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/medunlink_v2/nih__Oracle_Y_True.json",
+      "abs_diff": 0.002471924920677715,
+      "max_abs_diff": 0.002471924920677715,
+      "within_0.01_pass": true,
+      "notes": "Raw 14-disease binary matrix Y (CAL-selected lam=0.001): auc=0.556468; at ref lam=0.01: auc=0.554067 (|diff|=0.000071). Note: FIT-centered + L2-normalized Y yields 0.542608 because all-zero No-Finding rows become -mu/||mu||.",
+      "sensitivity_checks": {
+        "raw_binary_Y_at_lam0p01": 0.5540674195318755,
+        "fit_centered_l2_Y_cca": 0.5426079776697634
+      }
+    },
+    "item_08_c1b_nih_sealed_hc3_1_cca": {
+      "replicated_value": {
+        "maira2_to_raddino_cca": 0.9823155915836659,
+        "trivial_cxr_cca": 0.8433596736523497
+      },
+      "reference_value": {
+        "maira2_to_raddino_cca": 0.9823154606675674,
+        "trivial_cxr_cca": 0.8433596736523497
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c1b_nih_sealed/C3_NIH_SEALED_RESULTS.json",
+      "abs_diff": {
+        "maira2_to_raddino_cca": 1.309160985174529e-07,
+        "trivial_cxr_cca": 0.0
+      },
+      "max_abs_diff": 1.309160985174529e-07,
+      "within_0.01_pass": true,
+      "notes": "maira2->rad lam=0.001, trivial lam=0.001."
+    },
+    "item_09_c1b_nih_sealed_hc4_1_biohash_diffkey_cca": {
+      "replicated_value": {
+        "zeroshot_cca": 0.5082893455242404,
+        "adaptive_xk_cca": 0.9563654025408196,
+        "gap_auc": 0.44807605701657915
+      },
+      "reference_value": {
+        "zeroshot_cca": 0.5082890836920434,
+        "adaptive_xk_cca": 0.9563655334569181,
+        "gap_auc": 0.4480764497648747
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c4_nih_sealed/nih_sealed__rad_dino__BioHash_diffkey.json",
+      "abs_diff": {
+        "zeroshot_cca": 2.618321970349058e-07,
+        "adaptive_xk_cca": 1.309160985174529e-07,
+        "gap_auc": 3.927482955523587e-07
+      },
+      "max_abs_diff": 3.927482955523587e-07,
+      "within_0.01_pass": true,
+      "notes": "Bipolar np.sign(X @ Q) BioHash; Adaptive XK CCA lam=1.0, gap=44.81pp (>=40pp PASS=True). Note: H_C4_1 headline 0.9633 (0.963266) is rbf_kcca (xk_all_worst), while adaptive CCA itself is 0.956366."
+    },
+    "item_10_c1c_mimic_ecg_hc3_2_cca": {
+      "replicated_value": {
+        "trivial_ecg_norm_cca": 0.9269516499999999,
+        "hubert_to_resnet_cca": 0.8113772499999999
+      },
+      "reference_value": {
+        "trivial_ecg_norm_cca": 0.92695155,
+        "hubert_to_resnet_cca": 0.8113771
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c1c_mimic_ecg/C3_MIMIC_ECG_RESULTS.json",
+      "abs_diff": {
+        "trivial_ecg_norm_cca": 9.999999994736442e-08,
+        "hubert_to_resnet_cca": 1.4999999997655777e-07
+      },
+      "max_abs_diff": 1.4999999997655777e-07,
+      "within_0.01_pass": true,
+      "notes": "trivial lam=0.01, hubert->resnet lam=0.001."
+    },
+    "item_11_c1d_grape_tier1_retrieval": {
+      "replicated_value": {
+        "dinov2_raw_r1": 0.7391304347826086,
+        "dinov2_raw_ap": 0.4735897940133841,
+        "retfound_raw_r1": 0.12399355877616747,
+        "retfound_raw_ap": 0.09309911575440119
+      },
+      "reference_value": {
+        "dinov2_raw_r1": 0.7391304347826086,
+        "dinov2_raw_ap": 0.4735897940133841,
+        "retfound_raw_r1": 0.12399355877616747,
+        "retfound_raw_ap": 0.09309911575440119
+      },
+      "reference_file": "/2020900074/MAP/EvidenceFP/runs/run_20261207T0224Z_d2_nc_C3C4_confirmatory_v1/results/c1d_grape/C3_GRAPE_3TIER_RESULTS.json",
+      "abs_diff": {
+        "dinov2_raw_r1": 0.0,
+        "dinov2_raw_ap": 0.0,
+        "retfound_raw_r1": 0.0,
+        "retfound_raw_ap": 0.0
+      },
+      "max_abs_diff": 0.0,
+      "within_0.01_pass": true,
+      "notes": "mode=all_same_patient, n_queries=621 (ref=621), dataset mean-centered + L2-normalized. Without mean-centering: dinov2 R@1=0.724638, AP=0.440851; retfound R@1=0.122383, AP=0.084981.",
+      "sensitivity_checks": {
+        "uncentered_l2_dinov2_r1": 0.7246376811594203,
+        "uncentered_l2_dinov2_ap": 0.44085065221345693,
+        "uncentered_l2_retfound_r1": 0.12238325281803543,
+        "uncentered_l2_retfound_ap": 0.08498147583810212
+      }
+    }
+  }
+}

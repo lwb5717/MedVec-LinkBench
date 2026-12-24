@@ -1,0 +1,218 @@
+{
+  "run_id": "run_20261206T1358Z_d2_nc_S0_sealed_v1",
+  "created_utc": "2026-12-06T14:00:36Z",
+  "runtime_sec": 56.94,
+  "manifest_path": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1358Z_d2_nc_S0_sealed_v1/SEALED_HOLDOUT_MANIFEST.json",
+  "manifest_sha256": "57f43fc705ea3aab0a2c668ac32c8e1759ff36375938179ae841c7c482f5f941",
+  "generator_script_sha256": "c8795b9caa78fce9de4a1ba2db2369852bfa81b4dcd8e2d9d5db902083abe8f9",
+  "no_image_columns_read_assert": "PASS",
+  "no_sampling_no_split_assert": "PASS",
+  "datasets": {
+    "chexpert": {
+      "parquet_files": 24,
+      "columns_read": [
+        "Path",
+        "Sex",
+        "Age",
+        "Frontal/Lateral",
+        "AP/PA",
+        "No Finding",
+        "Enlarged Cardiomediastinum",
+        "Cardiomegaly",
+        "Lung Opacity",
+        "Lung Lesion",
+        "Edema",
+        "Consolidation",
+        "Pneumonia",
+        "Atelectasis",
+        "Pneumothorax",
+        "Pleural Effusion",
+        "Pleural Other",
+        "Fracture",
+        "Support Devices"
+      ],
+      "image_column_read": false,
+      "source_rows": 223648,
+      "source_patients": 64740,
+      "touched_patients_total": 6000,
+      "touched_patients_in_source": 6000,
+      "untouched_patients_total": 58740,
+      "sealed_eligible_patients": 24352,
+      "excluded_untouched_ineligible_patients": 34388,
+      "protocol_eligibility_counts": {
+        "frontal_lateral": 17841,
+        "frontal_lateral_diff_study": 8974,
+        "frontal_lateral_both_nodev": 14174,
+        "frontal_lateral_diff_study_both_nodev": 5073,
+        "crossvisit_nodev": 11971,
+        "both_frontal_lateral_and_crossvisit_nodev": 5460
+      },
+      "zero_intersection_with_touched_assert": "PASS"
+    },
+    "nih": {
+      "parquet_files": 42,
+      "columns_read": [
+        "patient_id",
+        "follow_up",
+        "view_position",
+        "patient_age",
+        "patient_sex",
+        "image_id",
+        "fold",
+        "labels",
+        "label_names"
+      ],
+      "image_column_read": false,
+      "source_rows": 112120,
+      "source_patients": 30805,
+      "touched_patients_total": 7123,
+      "touched_patients_in_source": 7123,
+      "untouched_patients_total": 23682,
+      "sealed_eligible_patients": 6179,
+      "excluded_untouched_single_visit_patients": 17503,
+      "protocol_eligibility_counts": {
+        "any_multivisit_ge2_followups": 6179,
+        "pa_crossvisit_ge2": 5441,
+        "ap_crossvisit_ge2": 738,
+        "ap_pa_crossview": 0
+      },
+      "zero_intersection_with_touched_assert": "PASS"
+    }
+  },
+  "touched_sources_audit": {
+    "nih": {
+      "pilot_nih_manifest": {
+        "file": "/2020900074/MAP/EvidenceFP/runs/run_20261205T1247Z_d2_pilot_v1/results/nih_manifest.jsonl",
+        "unique_in_file": 7123,
+        "new_added": 7123
+      },
+      "pilot_nih_pairs": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261205T1247Z_d2_pilot_v1/results/pairs",
+        "pattern": "nih*.npz",
+        "files_scanned": 3,
+        "unique_in_files": 7123,
+        "new_added": 0
+      },
+      "pilot_nih_emb": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261205T1247Z_d2_pilot_v1/results/emb",
+        "pattern": "nih*.npz",
+        "files_scanned": 5,
+        "unique_in_files": 0,
+        "new_added": 0
+      },
+      "p2_nih_pairs": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/pairs_p2",
+        "pattern": "nih*.npz",
+        "files_scanned": 3,
+        "unique_in_files": 7123,
+        "new_added": 0
+      },
+      "p2_nih_emb": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/emb",
+        "pattern": "nih*.npz",
+        "files_scanned": 5,
+        "unique_in_files": 0,
+        "new_added": 0
+      },
+      "p2_nih_def_scores": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/defense_p2/scores",
+        "pattern": "nih*.npz",
+        "files_scanned": 207,
+        "unique_in_files": 1426,
+        "new_added": 0
+      },
+      "p3_smoke_nih_npz": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/p3_1_smoke",
+        "pattern": "nih*.npz",
+        "files_scanned": 2,
+        "unique_in_files": 2850,
+        "new_added": 0
+      },
+      "p3_medv2_nih_npz": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/medunlink_v2",
+        "pattern": "nih*.npz",
+        "files_scanned": 0,
+        "unique_in_files": 0,
+        "new_added": 0
+      },
+      "p3_medv2_nih_scores": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/medunlink_v2/scores",
+        "pattern": "nih*.npz",
+        "files_scanned": 270,
+        "unique_in_files": 1426,
+        "new_added": 0
+      },
+      "p3_e3_nih_multivisit_rows": {
+        "file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/e3_multivisit/nih_multivisit_rows.json",
+        "unique_in_file": 0,
+        "new_added": 0
+      },
+      "p3_e1_openset_json_scan": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/e1_openset",
+        "files_scanned": 61,
+        "unique_in_files": 0,
+        "new_added": 0
+      },
+      "p3_e2_bayesian_json_scan": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/e2_bayesian",
+        "files_scanned": 22,
+        "unique_in_files": 0,
+        "new_added": 0
+      }
+    },
+    "chexpert": {
+      "p2_chexpert_manifest": {
+        "file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/chexpert_manifest.jsonl",
+        "unique_in_file": 6000,
+        "new_added": 6000
+      },
+      "p2_chexpert_flat_images": {
+        "file": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/chexpert_flat_images.jsonl",
+        "unique_in_file": 6000,
+        "new_added": 0
+      },
+      "p2_chex_fl_pairs": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/pairs_p2",
+        "pattern": "chexpert__frontal_lateral*.npz",
+        "files_scanned": 3,
+        "unique_in_files": 3500,
+        "new_added": 0
+      },
+      "p2_chex_cv_pairs": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/pairs_p2",
+        "pattern": "chexpert_cv*.npz",
+        "files_scanned": 3,
+        "unique_in_files": 2500,
+        "new_added": 0
+      },
+      "p2_chex_emb": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/emb",
+        "pattern": "chexpert*.npz",
+        "files_scanned": 9,
+        "unique_in_files": 0,
+        "new_added": 0
+      },
+      "p2_chex_def_scores": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T0104Z_d2_phase2_v1/results/defense_p2/scores",
+        "pattern": "chexpert*.npz",
+        "files_scanned": 207,
+        "unique_in_files": 700,
+        "new_added": 0
+      },
+      "p3_medv2_chex_npz": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/medunlink_v2",
+        "pattern": "chexpert*.npz",
+        "files_scanned": 0,
+        "unique_in_files": 0,
+        "new_added": 0
+      },
+      "p3_medv2_chex_scores": {
+        "dir": "/2020900074/MAP/EvidenceFP/runs/run_20261206T1101Z_d2_phase3_v1/results/medunlink_v2/scores",
+        "pattern": "chexpert*.npz",
+        "files_scanned": 270,
+        "unique_in_files": 700,
+        "new_added": 0
+      }
+    }
+  }
+}

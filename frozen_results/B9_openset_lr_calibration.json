@@ -1,0 +1,380 @@
+{
+  "gallery_size_N": 1200,
+  "n_queries": 1426,
+  "theoretical_calibrated_bounds": {
+    "LR>=10": {
+      "single_pair_markov_ub": 0.1,
+      "max_over_N1200_calibrated_ub": 1.0,
+      "expected_false_alarms_per_1426_queries_ub": 1426.0
+    },
+    "LR>=100": {
+      "single_pair_markov_ub": 0.01,
+      "max_over_N1200_calibrated_ub": 0.9999942159303087,
+      "expected_false_alarms_per_1426_queries_ub": 1425.99
+    },
+    "LR>=1000": {
+      "single_pair_markov_ub": 0.001,
+      "max_over_N1200_calibrated_ub": 0.6989865709066009,
+      "expected_false_alarms_per_1426_queries_ub": 996.75
+    }
+  },
+  "scorers": {
+    "rad_dino_maira2_to_rad_dino__cca": {
+      "nih_cal_cllr": 0.5058194926810834,
+      "nih_cal_cllr_min": 0.4807723146395125,
+      "nih_test": {
+        "auc": 0.9336649166255221,
+        "cllr": 0.4865521426109862,
+        "cllr_min": 0.459141424017206,
+        "cllr_cal_loss": 0.027410718593780248,
+        "E_H0_LR": 2.0766580710516815,
+        "P_H0_LR_ge_10": 0.021318373071528753,
+        "P_H0_LR_ge_100": 0.0033660589060308557,
+        "mean_score_H0": 0.04372832551598549,
+        "std_score_H0": 0.11211282014846802
+      },
+      "chexpert_fl_test_with_nih_calibrator": {
+        "auc": 0.570073469387755,
+        "cllr": 1.6994205970641827,
+        "cllr_min": 0.9777535479888213,
+        "cllr_cal_loss": 0.7216670490753614,
+        "E_H0_LR": 0.24700898828543957,
+        "P_H0_LR_ge_10": 0.001142857142857143,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": -9.944888734025881e-05,
+        "std_score_H0": 0.09001949429512024
+      },
+      "chexpert_cv_test_with_nih_calibrator": {
+        "auc": 0.8506632,
+        "cllr": 0.7868336324974453,
+        "cllr_min": 0.6769220500818725,
+        "cllr_cal_loss": 0.10991158241557286,
+        "E_H0_LR": 0.4640666072636095,
+        "P_H0_LR_ge_10": 0.0052,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.02263280749320984,
+        "std_score_H0": 0.0984470397233963
+      },
+      "e1a_strangers_1426x1200": {
+        "E_H0_LR": 0.23827819177792806,
+        "mean_score": 0.00036980959703214467,
+        "std_score": 0.08784141391515732,
+        "q99_LR": 2.137378997328709,
+        "q999_LR": 6.488534982079699,
+        "max_LR_median": 6.7868618466228785,
+        "max_LR_p99": 51.069796579670616
+      },
+      "nih_pos_vs_e1a_stranger_cllr": {
+        "auc": 0.9742282672625593,
+        "cllr": 0.35004952179349974,
+        "cllr_min": 0.2803508025935462,
+        "cllr_cal_loss": 0.06969871919995352,
+        "E_H0_LR": 0.2334464694514692,
+        "P_H0_LR_ge_10": 0.0,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.0005856927018612623,
+        "std_score_H0": 0.08801167458295822
+      },
+      "threshold_decomposition": {
+        "LR>=10": {
+          "observed_e1a_maxLR_FAR": 0.27840112201963535,
+          "recorded_p3_e1a_FAR": 0.27840112201963535,
+          "calibrated_markov_ub": 1.0,
+          "single_pair_P_H0_NIH_TEST": 0.021318373071528753,
+          "single_pair_P_H0_E1a_stranger": 0.0004277699859747546,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.9999999999941154,
+          "predicted_FAR_from_E1a_single_pair": 0.4015628707999823,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.02
+        },
+        "LR>=100": {
+          "observed_e1a_maxLR_FAR": 0.0021037868162692847,
+          "recorded_p3_e1a_FAR": 0.0021037868162692847,
+          "calibrated_markov_ub": 0.9999942159303087,
+          "single_pair_P_H0_NIH_TEST": 0.0033660589060308557,
+          "single_pair_P_H0_E1a_stranger": 1.753155680224404e-06,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.9825092689532927,
+          "predicted_FAR_from_E1a_single_pair": 0.002101577248045605,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.0
+        },
+        "LR>=1000": {
+          "observed_e1a_maxLR_FAR": 0.0,
+          "recorded_p3_e1a_FAR": 0.0,
+          "calibrated_markov_ub": 0.6989865709066009,
+          "single_pair_P_H0_NIH_TEST": 0.0,
+          "single_pair_P_H0_E1a_stranger": 0.0,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.0,
+          "predicted_FAR_from_E1a_single_pair": 0.0,
+          "drift_ratio_E1a_vs_NIH_single_pair": null
+        }
+      }
+    },
+    "rad_dino_maira2_to_rad_dino__infonce": {
+      "nih_cal_cllr": 0.4532717725937997,
+      "nih_cal_cllr_min": 0.4420424540834228,
+      "nih_test": {
+        "auc": 0.9463471415448228,
+        "cllr": 0.4259378676709021,
+        "cllr_min": 0.41495990260059096,
+        "cllr_cal_loss": 0.010977965070311124,
+        "E_H0_LR": 1.2575257808274136,
+        "P_H0_LR_ge_10": 0.022159887798036466,
+        "P_H0_LR_ge_100": 0.0012622720897615708,
+        "mean_score_H0": 0.11503953486680984,
+        "std_score_H0": 0.2128477841615677
+      },
+      "chexpert_fl_test_with_nih_calibrator": {
+        "auc": 0.5483122448979592,
+        "cllr": 2.5921471522004786,
+        "cllr_min": 0.9885854904690927,
+        "cllr_cal_loss": 1.603561661731386,
+        "E_H0_LR": 0.21827760407998748,
+        "P_H0_LR_ge_10": 0.002285714285714286,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.009809882380068302,
+        "std_score_H0": 0.19527046382427216
+      },
+      "chexpert_cv_test_with_nih_calibrator": {
+        "auc": 0.826596,
+        "cllr": 1.0225671975877078,
+        "cllr_min": 0.7222813169807614,
+        "cllr_cal_loss": 0.3002858806069464,
+        "E_H0_LR": 0.5851956349173572,
+        "P_H0_LR_ge_10": 0.0104,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.05668453499674797,
+        "std_score_H0": 0.2113201767206192
+      },
+      "e1a_strangers_1426x1200": {
+        "E_H0_LR": 0.2273232701191807,
+        "mean_score": -0.00037637451896443963,
+        "std_score": 0.201519176363945,
+        "q99_LR": 3.622583590511968,
+        "q999_LR": 14.303995829653942,
+        "max_LR_median": 16.927735245625584,
+        "max_LR_p99": 82.28610734983276
+      },
+      "nih_pos_vs_e1a_stranger_cllr": {
+        "auc": 0.9814682838646731,
+        "cllr": 0.2811527338623911,
+        "cllr_min": 0.24259786991527446,
+        "cllr_cal_loss": 0.03855486394711663,
+        "E_H0_LR": 0.2235779352985288,
+        "P_H0_LR_ge_10": 0.0019635343618513326,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.004544615745544434,
+        "std_score_H0": 0.1991288810968399
+      },
+      "threshold_decomposition": {
+        "LR>=10": {
+          "observed_e1a_maxLR_FAR": 0.8267882187938289,
+          "recorded_p3_e1a_FAR": 0.8176718092566619,
+          "calibrated_markov_ub": 1.0,
+          "single_pair_P_H0_NIH_TEST": 0.024544179523141654,
+          "single_pair_P_H0_E1a_stranger": 0.0019483403459560542,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.999999999999888,
+          "predicted_FAR_from_E1a_single_pair": 0.9037001960419994,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.08
+        },
+        "LR>=100": {
+          "observed_e1a_maxLR_FAR": 0.004207573632538569,
+          "recorded_p3_e1a_FAR": 0.0021037868162692847,
+          "calibrated_markov_ub": 0.9999942159303087,
+          "single_pair_P_H0_NIH_TEST": 0.0008415147265077139,
+          "single_pair_P_H0_E1a_stranger": 3.506311360448808e-06,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.6358694415329018,
+          "predicted_FAR_from_E1a_single_pair": 0.004198741542086992,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.0
+        },
+        "LR>=1000": {
+          "observed_e1a_maxLR_FAR": 0.0,
+          "recorded_p3_e1a_FAR": 0.0,
+          "calibrated_markov_ub": 0.6989865709066009,
+          "single_pair_P_H0_NIH_TEST": 0.0,
+          "single_pair_P_H0_E1a_stranger": 0.0,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.0,
+          "predicted_FAR_from_E1a_single_pair": 0.0,
+          "drift_ratio_E1a_vs_NIH_single_pair": null
+        }
+      }
+    },
+    "rad_dino_to_xrayclip__cca": {
+      "nih_cal_cllr": 0.573207175628564,
+      "nih_cal_cllr_min": 0.5602627757024627,
+      "nih_test": {
+        "auc": 0.8962050203690627,
+        "cllr": 0.5962009575336121,
+        "cllr_min": 0.5791031587396985,
+        "cllr_cal_loss": 0.0170977987939136,
+        "E_H0_LR": 1.792116007181777,
+        "P_H0_LR_ge_10": 0.02244039270687237,
+        "P_H0_LR_ge_100": 0.004067321178120617,
+        "mean_score_H0": 0.05632754787802696,
+        "std_score_H0": 0.11990713328123093
+      },
+      "chexpert_fl_test_with_nih_calibrator": {
+        "auc": 0.8319942857142857,
+        "cllr": 0.8165939050271862,
+        "cllr_min": 0.7184571637636984,
+        "cllr_cal_loss": 0.09813674126348781,
+        "E_H0_LR": 0.7665066913353168,
+        "P_H0_LR_ge_10": 0.008857142857142857,
+        "P_H0_LR_ge_100": 0.0005714285714285715,
+        "mean_score_H0": 0.028412576764822006,
+        "std_score_H0": 0.10347159951925278
+      },
+      "chexpert_cv_test_with_nih_calibrator": {
+        "auc": 0.8059824,
+        "cllr": 0.8734616701693348,
+        "cllr_min": 0.7594211354523376,
+        "cllr_cal_loss": 0.11404053471699727,
+        "E_H0_LR": 0.5532031296725461,
+        "P_H0_LR_ge_10": 0.0048,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.029133718460798264,
+        "std_score_H0": 0.10378482192754745
+      },
+      "e1a_strangers_1426x1200": {
+        "E_H0_LR": 0.2775231542039208,
+        "mean_score": -0.0003183203225489706,
+        "std_score": 0.09156665205955505,
+        "q99_LR": 2.6388833878998206,
+        "q999_LR": 10.232129185259893,
+        "max_LR_median": 6.0738919053755,
+        "max_LR_p99": 66.82569767764559
+      },
+      "nih_pos_vs_e1a_stranger_cllr": {
+        "auc": 0.960051655392048,
+        "cllr": 0.4264695013062985,
+        "cllr_min": 0.35769873555382276,
+        "cllr_cal_loss": 0.06877076575247576,
+        "E_H0_LR": 0.26971098361759105,
+        "P_H0_LR_ge_10": 0.0007012622720897616,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": -0.0006408662884496152,
+        "std_score_H0": 0.09118480980396271
+      },
+      "threshold_decomposition": {
+        "LR>=10": {
+          "observed_e1a_maxLR_FAR": 0.2924263674614306,
+          "recorded_p3_e1a_FAR": 0.2924263674614306,
+          "calibrated_markov_ub": 1.0,
+          "single_pair_P_H0_NIH_TEST": 0.02244039270687237,
+          "single_pair_P_H0_E1a_stranger": 0.0010431276297335204,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.9999999999985144,
+          "predicted_FAR_from_E1a_single_pair": 0.7141838420454116,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.05
+        },
+        "LR>=100": {
+          "observed_e1a_maxLR_FAR": 0.005610098176718092,
+          "recorded_p3_e1a_FAR": 0.005610098176718092,
+          "calibrated_markov_ub": 0.9999942159303087,
+          "single_pair_P_H0_NIH_TEST": 0.004067321178120617,
+          "single_pair_P_H0_E1a_stranger": 5.259467040673212e-06,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.9924841283275894,
+          "predicted_FAR_from_E1a_single_pair": 0.006291502140598038,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.0
+        },
+        "LR>=1000": {
+          "observed_e1a_maxLR_FAR": 0.0,
+          "recorded_p3_e1a_FAR": 0.0,
+          "calibrated_markov_ub": 0.6989865709066009,
+          "single_pair_P_H0_NIH_TEST": 0.0,
+          "single_pair_P_H0_E1a_stranger": 0.0,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.0,
+          "predicted_FAR_from_E1a_single_pair": 0.0,
+          "drift_ratio_E1a_vs_NIH_single_pair": null
+        }
+      }
+    },
+    "rad_dino_to_xrayclip__infonce": {
+      "nih_cal_cllr": 0.6233650556510969,
+      "nih_cal_cllr_min": 0.6136845825393128,
+      "nih_test": {
+        "auc": 0.8788369275073814,
+        "cllr": 0.631194050453588,
+        "cllr_min": 0.6220784723339168,
+        "cllr_cal_loss": 0.00911557811967123,
+        "E_H0_LR": 1.011952638639208,
+        "P_H0_LR_ge_10": 0.016129032258064516,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.13622498512268066,
+        "std_score_H0": 0.22563014924526215
+      },
+      "chexpert_fl_test_with_nih_calibrator": {
+        "auc": 0.7770171428571429,
+        "cllr": 0.9287095444354717,
+        "cllr_min": 0.805897821097453,
+        "cllr_cal_loss": 0.12281172333801871,
+        "E_H0_LR": 0.7167930621075692,
+        "P_H0_LR_ge_10": 0.008571428571428572,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.09563649445772171,
+        "std_score_H0": 0.22486206889152527
+      },
+      "chexpert_cv_test_with_nih_calibrator": {
+        "auc": 0.7655856,
+        "cllr": 1.0055530174794596,
+        "cllr_min": 0.8153521189286764,
+        "cllr_cal_loss": 0.19020089855078315,
+        "E_H0_LR": 0.5870570736665209,
+        "P_H0_LR_ge_10": 0.0056,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.06948111206293106,
+        "std_score_H0": 0.22451968491077423
+      },
+      "e1a_strangers_1426x1200": {
+        "E_H0_LR": 0.3218644534428474,
+        "mean_score": 0.0033823323901742697,
+        "std_score": 0.2149214893579483,
+        "q99_LR": 3.889618664062946,
+        "q999_LR": 10.806799685781966,
+        "max_LR_median": 10.858572013475865,
+        "max_LR_p99": 37.84997399828379
+      },
+      "nih_pos_vs_e1a_stranger_cllr": {
+        "auc": 0.9506248414045703,
+        "cllr": 0.4564060363614171,
+        "cllr_min": 0.3999155594941609,
+        "cllr_cal_loss": 0.05649047686725617,
+        "E_H0_LR": 0.3187280999482257,
+        "P_H0_LR_ge_10": 0.0008415147265077139,
+        "P_H0_LR_ge_100": 0.0,
+        "mean_score_H0": 0.003071320243179798,
+        "std_score_H0": 0.21553505957126617
+      },
+      "threshold_decomposition": {
+        "LR>=10": {
+          "observed_e1a_maxLR_FAR": 0.5631136044880786,
+          "recorded_p3_e1a_FAR": 0.5953716690042076,
+          "calibrated_markov_ub": 1.0,
+          "single_pair_P_H0_NIH_TEST": 0.014726507713884993,
+          "single_pair_P_H0_E1a_stranger": 0.0012488312295465172,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.9999999814579191,
+          "predicted_FAR_from_E1a_single_pair": 0.7767658376159451,
+          "drift_ratio_E1a_vs_NIH_single_pair": 0.08
+        },
+        "LR>=100": {
+          "observed_e1a_maxLR_FAR": 0.0,
+          "recorded_p3_e1a_FAR": 0.0,
+          "calibrated_markov_ub": 0.9999942159303087,
+          "single_pair_P_H0_NIH_TEST": 0.0,
+          "single_pair_P_H0_E1a_stranger": 0.0,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.0,
+          "predicted_FAR_from_E1a_single_pair": 0.0,
+          "drift_ratio_E1a_vs_NIH_single_pair": null
+        },
+        "LR>=1000": {
+          "observed_e1a_maxLR_FAR": 0.0,
+          "recorded_p3_e1a_FAR": 0.0,
+          "calibrated_markov_ub": 0.6989865709066009,
+          "single_pair_P_H0_NIH_TEST": 0.0,
+          "single_pair_P_H0_E1a_stranger": 0.0,
+          "predicted_FAR_from_NIH_H0_multiple_testing": 0.0,
+          "predicted_FAR_from_E1a_single_pair": 0.0,
+          "drift_ratio_E1a_vs_NIH_single_pair": null
+        }
+      }
+    }
+  },
+  "interpretation": "Using empirical single-pair stranger exceedance probabilities p_e1a(LR>=10) = 0.000428-0.001948 (0.043%-0.195%), the independent-pair approximation 1 - (1 - p_e1a)^1200 predicts 40.2%-90.4% max-LR>=10 false alarms across N=1,200 strangers, closely matching observed E1a FAR (27.8%-82.7%, slightly lower due to within-query gallery score correlation). At LR>=100, p_e1a = 0-5.3e-6 predicts 0.0%-0.63%, matching observed 0.0%-0.56%. Simultaneously, cross-institution transfer degrades calibration severely (CheXpert-FL C_llr = 0.817-2.592, cal_loss = +0.098-+1.604) and shifts E1a stranger scores downward (E_H0[LR] = 0.23-0.32; p_e1a is 12-50x smaller than in-domain NIH H0 p_nih = 1.47%-2.45%). Thus, LR>=10 false alarms stem from N=1,200 multiple testing amplifying tiny single-pair tails rather than upward LR inflation, and search claims must restrict to LR>=100 with target-domain recalibration."
+}
